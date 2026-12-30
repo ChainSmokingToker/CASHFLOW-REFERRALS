@@ -1,0 +1,820 @@
+{
+  "version": 1,
+  "offers": [
+    {
+      "id": "monzo-refer-a-friend",
+      "company": "Monzo",
+      "category": "banking",
+      "availability": "United Kingdom",
+      "reward": "A referral bonus may be available to both the existing customer and the invited friend. The current amount is shown in the referrer's Monzo invite flow and can vary by campaign.",
+      "url": "https://monzo.com/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "A referral bonus may be available to both the existing customer and the invited friend. The current amount is shown in the referrer's Monzo invite flow and can vary by campaign.",
+      "eligibility": "UK offer page; availability and reward depend on the account's live invite offer. Friend must satisfy Monzo's account-opening and identity checks.",
+      "how_to_earn": [
+        "The existing customer generates their unique invite link in Monzo.",
+        "The friend accepts the invitation and applies for a Monzo account within 30 days.",
+        "The friend makes their first card payment within 30 days, following the invite terms."
+      ],
+      "withdrawal": "Referral bonus credited according to the campaign terms shown in Monzo. The invite page controls reward timing; check the in-app offer.",
+      "restrictions": "The reward amount is not fixed on the public information page. Offer availability and conditions can change; the referrer must check their personalised invite page. Do not open an account solely for a reward without reviewing account features, fees and eligibility.",
+      "completion_time": "The invite page controls reward timing; check the in-app offer."
+    },
+    {
+      "id": "quidco-refer-a-friend",
+      "company": "Quidco",
+      "category": "cashback",
+      "availability": "United Kingdom",
+      "reward": "The referrer receives £20 on Basic or £25 on Premium; the invited friend receives £10. Both rewards are paid into Quidco accounts after the friend earns £5 in confirmed eligible cashback.",
+      "url": "https://www.quidco.com/article/refer-a-friend/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The referrer receives £20 on Basic or £25 on Premium; the invited friend receives £10. Both rewards are paid into Quidco accounts after the friend earns £5 in confirmed eligible cashback.",
+      "eligibility": "UK Quidco members; referrer reward depends on Basic or Premium membership. The friend must be a new eligible Quidco member.",
+      "how_to_earn": [
+        "The existing member shares their personal Quidco referral link.",
+        "The friend signs up through that link.",
+        "The friend earns at least £5 of confirmed eligible cashback from qualifying purchases.",
+        "Quidco adds the referral rewards to both members' accounts."
+      ],
+      "withdrawal": "Quidco account cashback balance. After the friend's £5 eligible cashback becomes confirmed.",
+      "restrictions": "Maximum 10 successful referral rewards in a rolling 12-month period. Gift-card purchases, bonus cashback and certain no-spend offers do not count towards the £5 threshold. Premium membership costs £1 in any month you shop; do not upgrade solely for a referral without checking the current terms. Reward amounts can change; the amount shown at the friend's sign-up may govern.",
+      "completion_time": "After the friend's £5 eligible cashback becomes confirmed."
+    },
+    {
+      "id": "moneysupermarket-supersaveclub-referral",
+      "company": "MoneySuperMarket SuperSaveClub",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "Both referrer and friend receive a gift card, with value depending on the qualifying product: loans £20; car, home, van and current accounts £15; pet, credit cards and certain energy £10; mobile contracts/SIM-only £5.",
+      "url": "https://www.moneysupermarket.com/refer-a-friend/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "Both referrer and friend receive a gift card, with value depending on the qualifying product: loans £20; car, home, van and current accounts £15; pet, credit cards and certain energy £10; mobile contracts/SIM-only £5.",
+      "eligibility": "UK residents aged 18 or over. Referrer must have access to the SuperSaveClub referral feature, which requires a qualifying MoneySuperMarket purchase. Friend must be a new customer or must not have purchased a qualifying product through MoneySuperMarket since 1 January 2020.",
+      "how_to_earn": [
+        "An eligible member obtains their unique referral link from SuperSaveClub.",
+        "The friend follows the link, signs in or creates an account, and purchases an eligible product.",
+        "The referrer and friend receive the gift card value assigned to that product, subject to the programme terms."
+      ],
+      "withdrawal": "Gift card selected in the SuperSaveClub wallet, with available redemption options subject to terms. MoneySuperMarket says to contact support if the reward has not appeared within 90 days of the qualifying purchase.",
+      "restrictions": "Not every product or provider qualifies; check the eligible-product list and qualifying banner. Certain insurance, credit card, loan, energy and current-account products are excluded. The referral programme terms limit rewards to five eligible friends per referrer per calendar year, despite no limit on link sharing. A purchase must make financial sense independently of the reward.",
+      "completion_time": "MoneySuperMarket says to contact support if the reward has not appeared within 90 days of the qualifying purchase."
+    },
+    {
+      "id": "santander-current-account-referral",
+      "company": "Santander UK",
+      "category": "banking",
+      "availability": "United Kingdom",
+      "reward": "£50 cash paid to the referrer and £50 cash paid to the eligible friend.",
+      "url": "https://www.santander.co.uk/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Friend must be a UK resident aged 18 or over. Friend must not hold, and must not have held, a Santander current account since 2020. Referrer must have received an invitation and hold an eligible open Santander current account.",
+      "how_to_earn": [
+        "The invited friend registers using the referrer's unique referral link or code.",
+        "The friend applies for an eligible Everyday, Edge, Edge Up or Edge Explorer current account before 1 February 2027.",
+        "By 1 March 2027, the friend pays at least £100 into the account and makes five eligible debit-card purchases of at least £5 each.",
+        "If all conditions are met, Santander pays both parties £50 by 31 March 2027."
+      ],
+      "withdrawal": "Cash paid directly into the Santander current account. By 31 March 2027, subject to the account remaining open and eligibility checks.",
+      "restrictions": "Offer starts 2 December 2026 and may be withdrawn. Maximum five referral rewards per referrer per calendar year. Cash withdrawals, transfers, direct debits, standing orders and other excluded transactions do not count as eligible card purchases. The friend must meet all requirements by the stated deadlines.",
+      "completion_time": "By 31 March 2027, subject to the account remaining open and eligibility checks."
+    },
+    {
+      "id": "wise-invite-programme",
+      "company": "Wise",
+      "category": "financial_services",
+      "availability": "United Kingdom and other supported international markets",
+      "reward": "Wise assigns different invite programmes by region and account. Depending on the programme, the referrer may receive fee credit, cashback or a cash referral reward; invited friends may receive a fee-free transfer or other sign-up benefit. The exact reward and qualifying threshold are shown on the account's invite page.",
+      "url": "https://wise.com/gb/about/referral?category=services",
+      "countries": [
+        "GB",
+        "WW"
+      ],
+      "reward_currency": "none",
+      "eligibility": "Programme availability and rewards depend on the referrer's country and account-specific invite programme. The friend must satisfy Wise's customer, identity and product eligibility requirements.",
+      "how_to_earn": [
+        "The existing customer opens their Wise invite page and checks which programme applies to their account.",
+        "The customer shares their unique invite link.",
+        "The friend signs up and completes the qualifying action specified in that programme, commonly a qualifying international transfer or eligible card spending.",
+        "The referrer tracks qualification and reward status from their Wise invite page."
+      ],
+      "withdrawal": "Varies by invite programme; may be Wise fee credit, cashback or a claimed referral reward. Programme-specific; the invite page shows qualification and claim instructions.",
+      "restrictions": "Do not assume the example reward amounts in Wise help articles apply to every account or region. Some invite variants require a substantial qualifying transfer; never encourage a transfer solely to trigger a reward if it is not otherwise needed. Benefits and reward types vary by region and can change.",
+      "completion_time": "Programme-specific; the invite page shows qualification and claim instructions."
+    },
+    {
+      "id": "eon-next-refer-a-friend",
+      "company": "E.ON Next",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "A £50 voucher for the existing customer and a £50 voucher for the friend who joins E.ON Next for electricity and gas using the referral link.",
+      "url": "https://www.eonnext.com/electricity-and-gas/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Referrer must be an eligible E.ON Next customer enrolled in the referral scheme. Friend must join E.ON Next for electricity and gas and meet the scheme terms.",
+      "how_to_earn": [
+        "The existing customer joins the Mention Me referral scheme through E.ON Next.",
+        "They share their unique referral link.",
+        "The friend signs up to E.ON Next for electricity and gas using that link.",
+        "Both receive a £50 voucher if the referral qualifies."
+      ],
+      "withdrawal": "Voucher. After the referred customer joins and the referral is validated; check current programme terms for timing.",
+      "restrictions": "Voucher, eligibility and qualifying supply terms apply. Compare tariffs, standing charges, exit fees and expected annual costs before switching; the reward may be much smaller than a tariff difference. Offer can change or be withdrawn.",
+      "completion_time": "After the referred customer joins and the referral is validated; check current programme terms for timing."
+    },
+    {
+      "id": "british-gas-energy-referral",
+      "company": "British Gas Energy",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "For a qualifying dual-fuel switch, the referrer and friend each receive £25 for electricity and £25 for gas, totalling £50 each. Single-fuel referral values may differ; check the live offer terms.",
+      "url": "https://www.britishgas.co.uk/offers/refer-a-friend.html",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Referrer must be an existing British Gas customer with an online account. Friend must be a new eligible energy customer and complete the qualifying switch.",
+      "how_to_earn": [
+        "An existing British Gas customer obtains the energy referral link through the official referral journey.",
+        "The friend follows the referral process and switches an eligible energy supply to British Gas.",
+        "After the qualifying switch is completed, both parties receive the stated voucher reward."
+      ],
+      "withdrawal": "Online gift voucher. The public page describes reward after completion; confirm timing in the live scheme terms.",
+      "restrictions": "The page advertises £25 for electricity and £25 for gas per party for dual-fuel referrals; single-fuel rewards may be lower. Existing customer status is required to refer. Compare the full tariff and annual cost before switching; do not switch solely for a voucher.",
+      "completion_time": "The public page describes reward after completion; confirm timing in the live scheme terms."
+    },
+    {
+      "id": "british-gas-boiler-referral",
+      "company": "British Gas Boiler Installation Referral",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "The existing customer and referred customer each receive a £100 reward option after a qualifying new boiler installation: an Amazon voucher, PayPal payment, or a £50 Hive voucher, subject to the live offer choices.",
+      "url": "https://www.britishgas.co.uk/offers/refer-a-friend.html",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "eligibility": "Referrer must have had a new boiler installed by British Gas and meet the programme requirements. The referred person must purchase an eligible new boiler installation.",
+      "how_to_earn": [
+        "The eligible British Gas customer uses the official new-boiler referral journey.",
+        "They share the referral recommendation with someone who needs a new boiler.",
+        "The referred person purchases and completes an eligible British Gas boiler installation.",
+        "Both parties receive the available reward, subject to the terms."
+      ],
+      "withdrawal": "Choice of Amazon voucher, PayPal payment or Hive voucher as offered by British Gas. After the qualifying installation and validation; check current terms.",
+      "restrictions": "The public page lists £100 Amazon voucher or PayPal payment, or £50 Hive voucher options for each party. A boiler is a major purchase. Compare quotes, warranties, installation scope and total cost; never buy one for the referral reward.",
+      "completion_time": "After the qualifying installation and validation; check current terms."
+    },
+    {
+      "id": "ecotricity-refer-a-friend",
+      "company": "Ecotricity",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Both parties receive £25 account credit for a qualifying switch to the Green Variable Tariff, or £10 account credit for eligible Fixed or PAYG tariffs. For PAYG customers, the equivalent value is provided as a John Lewis voucher.",
+      "url": "https://www.ecotricity.co.uk/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "friend_reward": "Both parties receive £25 account credit for a qualifying switch to the Green Variable Tariff, or £10 account credit for eligible Fixed or PAYG tariffs. For PAYG customers, the equivalent value is provided as a John Lewis voucher.",
+      "eligibility": "Referrer must be an Ecotricity customer. Friend must switch to an eligible Green Variable, Fixed or PAYG tariff.",
+      "how_to_earn": [
+        "The existing customer obtains their unique referral link from their online account or asks Ecotricity for a referral code.",
+        "The friend switches to an eligible Ecotricity tariff using the link or code.",
+        "Once the friend is on supply, both parties receive the reward associated with that tariff."
+      ],
+      "withdrawal": "Account credit, or John Lewis voucher of equivalent value for PAYG customers. Ecotricity says rewards are issued within 30 days after the friend is on supply.",
+      "restrictions": "£25 each applies to Green Variable; £10 each applies to eligible Fixed and PAYG tariffs. Check the chosen tariff's principal terms and whether the referrer/friend's payment type changes the reward form. Compare energy costs and tariff terms before switching.",
+      "completion_time": "Ecotricity says rewards are issued within 30 days after the friend is on supply."
+    },
+    {
+      "id": "octopus-energy-referral",
+      "company": "Octopus Energy",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "£50 Octopus account credit for the existing customer and £50 credit for the friend who joins using the referral link.",
+      "url": "https://share.octopus.energy/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "eligibility": "Referrer must be an Octopus Energy customer on supply with an online account. Friend must be a new eligible customer and use the referral link directly on Octopus's website.",
+      "how_to_earn": [
+        "The existing customer signs in to their Octopus Energy account and retrieves their personal referral link.",
+        "The friend uses that link to sign up directly on the Octopus website.",
+        "Octopus applies the referral credit to both accounts when the referral qualifies."
+      ],
+      "withdrawal": "Octopus Energy account credit. According to the referral scheme after the friend joins and the referral is tracked.",
+      "restrictions": "Referral credit may not be awarded if the friend joins through a switching site or another route. Account credit is not cash and can only be used under Octopus account-credit rules. Compare the tariff and expected energy cost before switching.",
+      "completion_time": "According to the referral scheme after the friend joins and the referral is tracked."
+    },
+    {
+      "id": "airbnb-host-referral",
+      "company": "Airbnb Host Referral",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Variable host referral reward for eligible UK home listings, currently displayed as £55–£704; eligible experience referrals display £39 and services referrals display £78–£157. Amount depends on listing type and eligibility.",
+      "url": "https://www.airbnb.co.uk/refer",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Airbnb members only. Eligible locations and listing types only; UK home reward range is shown on the current referral page. The referred host and listing must meet Airbnb's current programme rules.",
+      "how_to_earn": [
+        "An Airbnb member opens the official host referral page and shares their unique referral link.",
+        "The referred person creates an eligible listing in a supported location and listing category.",
+        "The referred host completes the programme's qualifying milestones.",
+        "Airbnb pays the applicable reward under the referral terms."
+      ],
+      "withdrawal": "Cash reward through Airbnb's host referral programme. After the referred listing meets the programme milestones; see the current referral terms.",
+      "restrictions": "The public page states displayed reward amounts expire on 16 February 2027. Rewards vary by listing type and location; £55–£704 is not a guaranteed amount. This is a host-acquisition referral, not a simple guest sign-up bonus. Hosting involves legal, tax, safety, insurance and local regulatory responsibilities.",
+      "completion_time": "After the referred listing meets the programme milestones; see the current referral terms.",
+      "expires": "2027-02-16"
+    },
+    {
+      "id": "lloyds-current-account-referral",
+      "company": "Lloyds Bank",
+      "category": "banking",
+      "availability": "United Kingdom",
+      "reward": "Both the referrer and eligible new customer receive £30 cash credit after the friend opens a qualifying Lloyds current account using the referral link.",
+      "url": "https://www.lloydsbank.com/current-accounts/refer-a-friend.html",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "Both the referrer and eligible new customer receive £30 cash credit after the friend opens a qualifying Lloyds current account using the referral link.",
+      "eligibility": "Referrer must hold a qualifying Lloyds current account. Friend must be a new Lloyds customer and pass account-opening checks. Student, Under 19s, Smart Start and specified excluded accounts do not qualify.",
+      "how_to_earn": [
+        "The existing customer generates and shares a referral link in the Lloyds mobile app.",
+        "The friend uses the link and opens an eligible Lloyds current account within 14 calendar days.",
+        "Lloyds pays £30 to the referrer and friend within 35 calendar days of the account opening."
+      ],
+      "withdrawal": "Cash credit into the referrer's oldest Lloyds or Halifax current account and the friend's new Lloyds account. Within 35 calendar days of the friend's account opening.",
+      "restrictions": "Maximum five paid referrals per calendar year. Referral links expire after 14 days; generate a new link if needed. Offer may change or be withdrawn without notice. An account opening is subject to eligibility and approval; do not open an account solely for the reward.",
+      "completion_time": "Within 35 calendar days of the friend's account opening."
+    },
+    {
+      "id": "starling-bank-refer-a-friend",
+      "company": "Starling Bank",
+      "category": "banking",
+      "availability": "United Kingdom",
+      "reward": "£25 for the referrer and £25 for the invited friend, paid into their Starling Friend Fund Space after the friend opens a personal current account and sets up a Direct Debit within 30 days.",
+      "url": "https://www.starlingbank.com/refer-a-friend/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "£25 for the referrer and £25 for the invited friend, paid into their Starling Friend Fund Space after the friend opens a personal current account and sets up a Direct Debit within 30 days.",
+      "eligibility": "Referrer must have an active, unrestricted eligible Starling account and be invited to participate. Friend must be aged 18 or over, eligible to open a personal current account and must never have held a Starling account.",
+      "how_to_earn": [
+        "The existing customer finds their referral code in the Starling app.",
+        "The friend enters the code during personal current-account onboarding.",
+        "The friend sets up a Direct Debit within 30 days of opening the account.",
+        "Starling credits £25 to each eligible customer's Friend Fund Space."
+      ],
+      "withdrawal": "£25 credited to each person's Starling Friend Fund Space. Within 30 days after all reward conditions are met, subject to the programme terms.",
+      "restrictions": "The public referral page states a maximum of 10 paid referrals. Business, joint, teen, under-16, student, savings and currency accounts are not covered by the personal-account referral offer. Reward conditions may differ by invitation or campaign; check the in-app referral screen and current terms.",
+      "completion_time": "Within 30 days after all reward conditions are met, subject to the programme terms."
+    },
+    {
+      "id": "ovo-energy-refer-a-friend",
+      "company": "OVO Energy",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "For a qualifying dual-fuel switch, both parties receive £50 energy account credit; for a single-fuel switch, both receive £25 credit (gas credit is £23.81 before VAT adjustment).",
+      "url": "https://www.ovoenergy.com/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "friend_reward": "For a qualifying dual-fuel switch, both parties receive £50 energy account credit; for a single-fuel switch, both receive £25 credit (gas credit is £23.81 before VAT adjustment).",
+      "eligibility": "Referrer must be an existing OVO customer with a credit meter; prepayment customers are excluded. Friend must be new to OVO and must not have been an OVO customer in the previous three months. Friend must use the referral link, have a credit meter and set up a monthly Direct Debit.",
+      "how_to_earn": [
+        "The existing customer shares their unique referral link from the OVO app.",
+        "The friend uses that link to switch to OVO as a new eligible customer.",
+        "The friend must have a credit meter and pay by monthly Direct Debit.",
+        "After 90 days with OVO, the applicable credit is applied to both energy accounts."
+      ],
+      "withdrawal": "OVO energy account credit, not cash and not withdrawable. Applied around Day 90 after the successful switch, provided all conditions remain met.",
+      "restrictions": "Dual fuel: £50 credit each. Single electricity: £25 each. Single gas: £23.81 each before VAT adjustment. Prepayment meter customers are excluded. The credit cannot be paid into a bank account or transferred. OVO says the link should be shared with close friends and family; do not spam. Compare tariff rates and standing charges before switching.",
+      "completion_time": "Applied around Day 90 after the successful switch, provided all conditions remain met."
+    },
+    {
+      "id": "uw-refer-a-friend",
+      "company": "Utility Warehouse",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "£50 bill credit for the existing customer and £50 bill credit for the referred friend after the friend joins UW as a homeowner and takes at least two eligible services.",
+      "url": "https://uw.co.uk/win-win",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "eligibility": "Referrer must be an existing UW customer and not a UW Partner. Friend must be a new customer, a homeowner and live at a different address from the referrer. Eligible services include energy, broadband, mobile, Boiler & Home Cover or Income Protector, subject to the detailed service-counting rules.",
+      "how_to_earn": [
+        "The existing customer shares their personal referral link from the UW app or My Account.",
+        "The friend uses the link to join UW and signs up for at least two different eligible services.",
+        "The required services go live and the qualifying bill is processed.",
+        "UW applies the £50 bill credit to each eligible account."
+      ],
+      "withdrawal": "One-off bill credit on each UW account. Within 60 days of the friend's successful sign-up, subject to the programme terms and qualifying services.",
+      "restrictions": "Two energy fuels count as one service; two insurance services also count as one service. Some mobile SIM combinations have special counting rules. This is bill credit, not cash. Check the complete service bundle price and contract terms before joining; do not buy unwanted services for a referral reward.",
+      "completion_time": "Within 60 days of the friend's successful sign-up, subject to the programme terms and qualifying services."
+    },
+    {
+      "id": "topcashback-refer-and-earn",
+      "company": "TopCashback",
+      "category": "cashback",
+      "availability": "United Kingdom",
+      "reward": "The new member can receive a £10 sign-up bonus and the referrer receives £20 as a Classic member or £25 as a Plus member after the new member earns at least £10 approved cashback at eligible brands within 180 days.",
+      "url": "https://www.topcashback.co.uk/refer-and-earn/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "New member must join through a valid referral link between 18 December 2026 and 31 January 2027, 11:59pm GMT, for the currently published sign-up promotion. New member must be eligible as a genuinely new TopCashback member. Referrer reward depends on Classic or Plus membership.",
+      "how_to_earn": [
+        "The existing member shares their personal referral link.",
+        "The new member joins through the link during the promotional window.",
+        "The new member earns at least £10 approved cashback at eligible brands within 180 days.",
+        "TopCashback awards the new member's £10 sign-up bonus and the referrer's tier-dependent referral bonus."
+      ],
+      "withdrawal": "TopCashback cashback balance, withdrawable subject to account rules. After the £10 qualifying approved cashback threshold is reached and confirmed.",
+      "restrictions": "Current sign-up bonus campaign ends 31 January 2027; re-check before listing after that date. Referrer receives £20 on Classic or £25 on Plus; new member receives £10. The £10 qualifying cashback must be approved and earned within 180 days. Do not make purchases you would not otherwise make just to unlock the bonus.",
+      "completion_time": "After the £10 qualifying approved cashback threshold is reached and confirmed.",
+      "expires": "2027-01-31"
+    },
+    {
+      "id": "edf-energy-festive-refer-a-friend-2026",
+      "company": "EDF Energy",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Under the festive campaign, the referrer receives £100 energy account credit and the new customer receives £75 energy account credit after a qualifying switch and first payment.",
+      "url": "https://www.edfenergy.com/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "eligibility": "The offer applies to referrals made between 16 November 2026 and 5 January 2027. Referrer must be an eligible EDF customer with access to a referral link. Friend must be a new eligible residential EDF customer and complete a qualifying switch.",
+      "how_to_earn": [
+        "The existing EDF customer gets their exclusive referral link from MyAccount.",
+        "The friend uses the link to switch to an eligible EDF energy tariff.",
+        "After the friend has switched and made their first payment, EDF credits both accounts according to the campaign terms."
+      ],
+      "withdrawal": "EDF energy account credit, not cash. Shortly after the referred friend has switched and made their first payment, subject to terms.",
+      "restrictions": "Campaign ends 5 January 2027 and may be withdrawn or changed under its terms. Reward amounts differ: £100 for referrer and £75 for friend. Credit is applied to energy accounts, not paid as cash. Compare tariff rates, standing charges and exit terms before switching.",
+      "completion_time": "Shortly after the referred friend has switched and made their first payment, subject to terms.",
+      "expires": "2027-01-05"
+    },
+    {
+      "id": "monese-invite-and-earn",
+      "company": "Monese",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "Up to £10 each per referred friend: £5 each after the friend orders a physical card and completes their first card transaction, then a further £5 each after the friend spends £500 on card transactions or sends £500 internationally outside the EU/EEA.",
+      "url": "https://www.monese.com/features/invite-and-earn",
+      "countries": [
+        "GB",
+        "EU"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Referrer and friend must be at least 18 and reside in a country where Monese offers services. The friend must be a new eligible Monese customer. The programme allows up to 15 referred customers.",
+      "how_to_earn": [
+        "The existing customer shares their personal invite code or link from the Monese app.",
+        "The friend signs up using the code or link and orders a physical card.",
+        "After the friend's first successful card transaction, both receive £5.",
+        "After the friend reaches £500 in card transactions or eligible international transfers outside the EU/EEA, both receive another £5."
+      ],
+      "withdrawal": "Cash bonus credited to Monese accounts. £5 each after the first qualifying card transaction; another £5 each after the £500 milestone.",
+      "restrictions": "Maximum 15 referred customers under the published programme terms. The £500 second-stage threshold is substantial; do not spend or transfer money unnecessarily to trigger it. Check current in-app terms for country-specific eligibility and any campaign changes.",
+      "completion_time": "£5 each after the first qualifying card transaction; another £5 each after the £500 milestone."
+    },
+    {
+      "id": "pockit-refer-a-friend",
+      "company": "Pockit",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "Both parties can receive a variable cash reward between £10 and £100. The amount is shown in the current referral offer and depends on the campaign.",
+      "url": "https://help.pockit.com/support/solutions/articles/151000201002-how-can-i-refer-a-friend-",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "Both parties can receive a variable cash reward between £10 and £100. The amount is shown in the current referral offer and depends on the campaign.",
+      "eligibility": "Referrer must have an active Pockit account. Friend must be over 18, new to Pockit and pass identity verification.",
+      "how_to_earn": [
+        "The existing customer shares their unique referral link or code from the Pockit app or web account.",
+        "The friend opens a new Pockit account and completes identity verification.",
+        "The friend adds at least £10 to the account.",
+        "The friend makes eight eligible online or in-store Pockit card purchases within the first 30 days.",
+        "Pockit credits the applicable referral bonuses after the qualifying actions."
+      ],
+      "withdrawal": "Cash credited to Pockit accounts. Pockit says the bonus is credited 30 days after the friend completes all qualifying actions.",
+      "restrictions": "The reward is variable between £10 and £100 for each party; check the current offer shown in the app. The friend must fund the account and make eight genuine purchases. Do not make unnecessary purchases just to earn a reward. Pockit may exclude referrals it considers abusive or fraudulent.",
+      "completion_time": "Pockit says the bonus is credited 30 days after the friend completes all qualifying actions."
+    },
+    {
+      "id": "snoop-refer-a-friend",
+      "company": "Snoop",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "£5 Amazon voucher for the referrer and £5 Amazon voucher for the new user when the new user signs up through the referral link, connects a bank or credit-card account and keeps the app installed and account connected for 28 days.",
+      "url": "https://snoop.app/invite/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Referrer must be a registered Snoop customer who has been served the specific Amazon referral reward in the app. Friend must never have used Snoop before. Both parties must satisfy the campaign terms.",
+      "how_to_earn": [
+        "The existing customer must have been served the Amazon referral offer in the Snoop app.",
+        "The referrer shares their personal referral link from the app or referral email.",
+        "The new user downloads Snoop using that link, registers and connects a bank or credit-card account.",
+        "The new user keeps the app installed and the account connected for 28 days.",
+        "Snoop emails the £5 Amazon voucher to each eligible participant."
+      ],
+      "withdrawal": "Amazon voucher emailed to each eligible participant. On or shortly after 28 days following successful account connection.",
+      "restrictions": "Promotion is scheduled to end 31 January 2027 and can be withdrawn earlier. Only selected Snoop users who see the offer in-app can refer. No cash alternative is offered. The ad-blocking restriction is part of Snoop's published campaign terms; users should review the privacy implications before participating.",
+      "completion_time": "On or shortly after 28 days following successful account connection.",
+      "expires": "2027-01-31"
+    },
+    {
+      "id": "chip-refer-a-friend",
+      "company": "Chip",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "£50 cash bonus to the eligible existing Chip customer for each qualifying referral. The public offer does not advertise a separate cash reward for the new customer.",
+      "url": "https://www.getchip.uk/promotions/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Referrer must be an eligible existing Chip customer with access to the referral offer. Friend must be a new eligible Chip customer and satisfy the product and identity checks.",
+      "how_to_earn": [
+        "The existing Chip customer opens Promos & Referrals in the app and shares their referral link.",
+        "The friend joins Chip using the invitation and completes the qualifying deposit.",
+        "The friend deposits at least £1,000 and keeps the qualifying balance for 90 days.",
+        "Chip awards the £50 referral bonus to the eligible referrer, subject to the campaign terms."
+      ],
+      "withdrawal": "Chip cash bonus credited under the promotion terms. After the qualifying 90-day holding period and validation.",
+      "restrictions": "Offer is stated to run from 11 November 2026 until 7 January 2027 at 23:59. The £1,000 deposit must remain held for 90 days; this is not a quick or risk-free sign-up bonus. The public page advertises £50 for the referrer; it does not promise a matching reward to the friend. Check the in-app terms, eligible account type and withdrawal rules before depositing.",
+      "completion_time": "After the qualifying 90-day holding period and validation."
+    },
+    {
+      "id": "zilch-refer-a-friend",
+      "company": "Zilch",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "£5 Zilch Rewards for the referrer and £5 for the invited friend after the friend is approved and completes the qualifying first Tap and Pay purchase.",
+      "url": "https://www.zilch.com/uk/referral/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "friend_reward": "£5 Zilch Rewards for the referrer and £5 for the invited friend after the friend is approved and completes the qualifying first Tap and Pay purchase.",
+      "eligibility": "Referrer must be a UK resident aged 18 or over with an existing Zilch account. Friend must be a new eligible customer and be approved for a Zilch account.",
+      "how_to_earn": [
+        "The existing customer opens My Account in the Zilch app and selects Refer and earn.",
+        "The customer shares their unique referral link.",
+        "The friend signs up through the link, completes identity verification and is approved for a Zilch account within 30 calendar days.",
+        "The friend receives their Zilch card and completes the qualifying first Tap and Pay purchase.",
+        "Zilch awards £5 Rewards to each party."
+      ],
+      "withdrawal": "Zilch Rewards balance, redeemable towards eligible purchases rather than withdrawable cash. After the qualifying referral and purchase are confirmed.",
+      "restrictions": "Reward is £5 in Zilch Rewards, not cash. Zilch states that referral rewards may vary during promotional periods. Zilch is a credit product; credit is subject to status and fees may apply. Do not borrow or spend unnecessarily for a referral reward.",
+      "completion_time": "After the qualifying referral and purchase are confirmed."
+    },
+    {
+      "id": "clearpay-invite-a-friend",
+      "company": "Clearpay",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "£10 promotional credit for the referrer and £10 for the invited new customer, each usable against an eligible future Clearpay purchase of £50 or more.",
+      "url": "https://www.clearpay.co.uk/en-GB/refer",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "eligibility": "Referrer must be an eligible Clearpay customer. Friend must be a new customer without an active Clearpay account and must not have had an active account within the previous 12 calendar months.",
+      "how_to_earn": [
+        "The existing customer shares their referral code or link from the Clearpay app.",
+        "The friend signs up through the referral and completes their first Clearpay purchase.",
+        "The referrer receives a £10 promotional code and the friend receives £10 referral credit.",
+        "Each party redeems their credit against an eligible future Clearpay purchase of at least £50."
+      ],
+      "withdrawal": "One-time promotional credit applied to eligible Clearpay purchases, not cash. Issued after the qualifying first purchase; each promo expires 90 days after issue.",
+      "restrictions": "Promotional credit is not cash and is one-time use only. Each credit expires 90 days after issue. Clearpay credit is subject to status; late fees up to £24 per order may apply and missed payments can affect future access to credit. Do not buy something unnecessary or use instalment credit just to obtain the discount.",
+      "completion_time": "Issued after the qualifying first purchase; each promo expires 90 days after issue."
+    },
+    {
+      "id": "klarna-invite-friends",
+      "company": "Klarna",
+      "category": "financial_services",
+      "availability": "United Kingdom and other supported international markets",
+      "reward": "Referral rewards are awarded as cashback reward points. The exact reward amount, campaign cap and qualifying actions are displayed in the eligible customer's Klarna app and may vary by campaign or country.",
+      "url": "https://www.klarna.com/uk/refer-a-friend/",
+      "countries": [
+        "GB",
+        "WW"
+      ],
+      "reward_currency": "none",
+      "eligibility": "Referrer must be an existing Klarna customer with no outstanding overdue balance. Friend must be eligible to create a Klarna account in their country. Campaign availability, caps and friend eligibility vary.",
+      "how_to_earn": [
+        "An eligible existing customer opens the referral feature in the Klarna app and shares their unique invite link.",
+        "The friend uses the link and follows the prompts in the current campaign.",
+        "The referrer tracks referral progress and rewards in the Klarna app."
+      ],
+      "withdrawal": "Cashback reward points credited to Klarna Balance. After the friend completes the campaign steps; track status in the Klarna app.",
+      "restrictions": "No fixed public reward amount is stated on the general referral page; do not display the £10 directory claim as guaranteed. Klarna Balance is required to redeem rewards. Campaign caps and qualifying actions vary; check the personalised invitation before participating.",
+      "completion_time": "After the friend completes the campaign steps; track status in the Klarna app."
+    },
+    {
+      "id": "revolut-invite-friends",
+      "company": "Revolut",
+      "category": "financial_services",
+      "availability": "United Kingdom and other supported international markets",
+      "reward": "Campaign-specific reward for the referrer; the amount and whether the invitee also receives a reward are defined in the personalised email or in-app invitation. No universal public reward amount.",
+      "url": "https://www.revolut.com/en-GB/legal/referrals-terms/",
+      "countries": [
+        "GB",
+        "EU",
+        "WW"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Referrer must have an active, unrestricted Revolut Personal account and receive a campaign invitation. Friend must not already have a Revolut Personal account and must be eligible in their country. The invitee reward, if any, depends on the campaign invitation.",
+      "how_to_earn": [
+        "The existing customer must receive a referral campaign invitation by email or in the Revolut app.",
+        "The customer shares the unique referral link from the referrals area with someone they know and have permission to contact.",
+        "The friend opens their first eligible Revolut Personal account using the link, verifies identity, adds funds, orders a physical card and makes the required eligible card payments.",
+        "The referrer tracks completion and reward status in the Revolut app."
+      ],
+      "withdrawal": "Cash or other reward as specified in the personalised campaign invitation. After all campaign steps are completed and validated before the invitation deadline.",
+      "restrictions": "Only selected customers receive referral invitations; the programme is not a universal guaranteed bonus. Revolut states a maximum of five successful referrals within each campaign period in its general campaign guidance. Transfers between Revolut customers, gambling, gift cards, money transfers and some financial transactions do not count as eligible purchases. Revolut prohibits unsolicited referrals and misleading promotion; share only with people you know who agree to receive it.",
+      "completion_time": "After all campaign steps are completed and validated before the invitation deadline."
+    },
+    {
+      "id": "vinted-invite-friends",
+      "company": "Vinted",
+      "category": "shopping",
+      "availability": "United Kingdom",
+      "reward": "Both parties can earn up to £15 in Vinted vouchers: £5 when the friend lists three items within seven days, then two £5 vouchers when they make a first eligible sale within 30 days.",
+      "url": "https://www.vinted.co.uk/help/392/318-inviting-your-friends-to-vinted",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "Both parties can earn up to £15 in Vinted vouchers: £5 when the friend lists three items within seven days, then two £5 vouchers when they make a first eligible sale within 30 days.",
+      "eligibility": "The referral link must be used to register a new account on the same country's Vinted platform. Friend's first sale must be to another member, not the referrer.",
+      "how_to_earn": [
+        "Share the unique referral link.",
+        "Friend registers directly through the link in a web browser.",
+        "Both receive £5 when the friend lists three items within seven days.",
+        "Both receive two additional £5 vouchers when the friend sells an item to another member using Buy now within 30 days."
+      ],
+      "withdrawal": "Vinted shopping vouchers for eligible orders of £15 or more. Issued as milestones are completed; each voucher expires after 90 days.",
+      "restrictions": "Vouchers are not cash. One voucher per order; eligible order must be £15 or more. Country-specific referral programmes apply.",
+      "completion_time": "Issued as milestones are completed; each voucher expires after 90 days."
+    },
+    {
+      "id": "three-refer-a-friend",
+      "company": "Three UK",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Up to £80 cashback for a successful referral. Reward depends on the eligible Pay Monthly phone, SIM Only or Mobile Broadband purchase; referrer can choose how to share it.",
+      "url": "https://www.three.co.uk/support/bills-and-contracts/managing-your-account/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Referrer must be a UK resident aged 18 or over. Friend must purchase an eligible product through the link.",
+      "how_to_earn": [
+        "Referrer requests a unique referral link from Three.",
+        "Friend uses the link to buy an eligible product directly from Three.",
+        "After order confirmation and the return period, cashback instructions are sent.",
+        "Referrer chooses whether to share the reward with the friend."
+      ],
+      "withdrawal": "Cashback, with the referrer able to share the reward. Around seven weeks after order; some products can take up to 90 days.",
+      "restrictions": "Reward varies by product and may be up to £80. Returns or cancellation can invalidate the reward. Check the live product reward before ordering.",
+      "completion_time": "Around seven weeks after order; some products can take up to 90 days."
+    },
+    {
+      "id": "hyperoptic-refer-and-earn",
+      "company": "Hyperoptic",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Both parties receive a voucher worth up to £75 for a successful residential broadband referral; referrer can earn up to £1,500 per year for up to 20 eligible referrals.",
+      "url": "https://www.hyperoptic.com/home-broadband/refer-and-earn",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "Both parties receive a voucher worth up to £75 for a successful residential broadband referral; referrer can earn up to £1,500 per year for up to 20 eligible referrals.",
+      "eligibility": "Eligible residential Hyperoptic package required. Orders through comparison sites or affiliate links are excluded.",
+      "how_to_earn": [
+        "Referrer obtains a unique link in My Account.",
+        "Friend orders an eligible residential package directly using the link.",
+        "After the new service is active for 30 days, both parties qualify.",
+        "Hyperoptic sends the reward within 90 days of activation."
+      ],
+      "withdrawal": "Voucher for each party. Within 90 days after activation, provided service has been active for 30 days.",
+      "restrictions": "Voucher value is up to £75 depending on package. Maximum 20 eligible referrals per year. Availability depends on Hyperoptic network coverage.",
+      "completion_time": "Within 90 days after activation, provided service has been active for 30 days."
+    },
+    {
+      "id": "virgin-media-refer-a-friend",
+      "company": "Virgin Media",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Cashback of up to £50 each for eligible broadband, TV and home phone services; mobile referrals can pay up to £25 each. Exact reward depends on product.",
+      "url": "https://www.virginmedia.com/help/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Friend must be a new customer buying an eligible service. Some discounted, partner and short-term contracts are excluded.",
+      "how_to_earn": [
+        "Referrer obtains a unique link and code.",
+        "Friend orders an eligible service using the link or code.",
+        "Friend keeps the service through the cooling-off period and required installation period.",
+        "Reward is confirmed through Aklamio and can be paid to a bank account or PayPal."
+      ],
+      "withdrawal": "Cashback paid by bank transfer or PayPal through Aklamio. After the 30-day cancellation period and 60 days of installed service; processing can take up to nine weeks.",
+      "restrictions": "Up to £50 each for eligible cable services; up to £25 each for mobile. Excluded affiliate/partner channels and contracts shorter than 12 months may not qualify. Cancellation can invalidate reward.",
+      "completion_time": "After the 30-day cancellation period and 60 days of installed service; processing can take up to nine weeks."
+    },
+    {
+      "id": "toob-refer-a-friend",
+      "company": "toob",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "A £25 voucher for the referrer and £25 for the friend after the friend's new 12- or 24-month broadband connection has been live for 14 days.",
+      "url": "https://www.toob.co.uk/refer/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Anyone can refer. Friend must be a new toob customer on an eligible 12- or 24-month contract.",
+      "how_to_earn": [
+        "Register on toob's referral page and obtain a unique link or QR code.",
+        "Friend uses it to sign up for a 12- or 24-month broadband contract.",
+        "After the connection has been live for 14 days, both receive a £25 voucher."
+      ],
+      "withdrawal": "Voucher; options include Amazon, Marks & Spencer and Tesco. After the referred connection has been live for 14 days.",
+      "restrictions": "Voucher is not cash. Broadband availability is limited to toob network areas. Check contract price and coverage.",
+      "completion_time": "After the referred connection has been live for 14 days."
+    },
+    {
+      "id": "attapoll-invite-earn",
+      "company": "AttaPoll",
+      "category": "surveys",
+      "availability": "United Kingdom",
+      "reward": "In the UK, both referrer and new user receive £0.40 for a valid sign-up; referrer also earns 10% of the referred user's completed survey earnings for life.",
+      "url": "https://attapoll.com/en-gb/ambassadors/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "In the UK, both referrer and new user receive £0.40 for a valid sign-up; referrer also earns 10% of the referred user's completed survey earnings for life.",
+      "eligibility": "Users must be at least 18 and live in a supported country. UK sign-up reward is £0.40 each; other countries differ.",
+      "how_to_earn": [
+        "Share the unique referral code or link.",
+        "Friend installs AttaPoll and enters the code within seven days of registration.",
+        "Both receive the UK sign-up reward after a valid referral.",
+        "Referrer receives 10% of the referred user's completed survey earnings."
+      ],
+      "withdrawal": "AttaPoll account balance, subject to app withdrawal options and minimum threshold. Sign-up reward after valid registration; ongoing share accrues as surveys are completed.",
+      "restrictions": "Survey availability and earnings vary. 10% applies to completed survey earnings, not all app activity. Survey income is not guaranteed.",
+      "completion_time": "Sign-up reward after valid registration; ongoing share accrues as surveys are completed."
+    },
+    {
+      "id": "dropbox-referral-storage",
+      "company": "Dropbox",
+      "category": "software",
+      "availability": "United Kingdom",
+      "reward": "Both parties receive extra storage: 500 MB per referral for Basic users and 1 GB per referral for Plus users.",
+      "url": "https://www.dropbox.com/en_GB/refer",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "none",
+      "friend_reward": "Both parties receive extra storage: 500 MB per referral for Basic users and 1 GB per referral for Plus users.",
+      "eligibility": "Referrer must have an eligible Dropbox Basic or Plus account. Friend must create and validate a new account through the invitation.",
+      "how_to_earn": [
+        "Sign in to Dropbox and open Refer a friend in account settings.",
+        "Share the custom invite link or send an email invitation.",
+        "Friend creates and validates a new Dropbox account using the link.",
+        "Dropbox adds bonus storage to both accounts."
+      ],
+      "withdrawal": "Additional Dropbox storage, not cash. After the referred account is created and validated.",
+      "restrictions": "Basic users receive 500 MB per referral up to 16 GB. Plus users receive 1 GB per referral up to 32 GB. Shared folders do not count as referrals.",
+      "completion_time": "After the referred account is created and validated."
+    },
+    {
+      "id": "nordvpn-refer-a-friend",
+      "company": "NordVPN",
+      "category": "software",
+      "availability": "United Kingdom and other supported international markets",
+      "reward": "Referrer receives three extra months of NordVPN for each successful referral. Friend receives one extra month on a monthly plan or three extra months on a one- or two-year plan.",
+      "url": "https://nordvpn.com/refer-a-friend/",
+      "countries": [
+        "GB",
+        "WW"
+      ],
+      "reward_currency": "none",
+      "friend_reward": "Referrer receives three extra months of NordVPN for each successful referral. Friend receives one extra month on a monthly plan or three extra months on a one- or two-year plan.",
+      "eligibility": "Referrer must have an eligible Nord Account and subscription obtained outside Apple App Store or Google Play Store. Friend must be new to NordVPN and purchase through the link.",
+      "how_to_earn": [
+        "Open Refer a friend in Nord Account or eligible NordVPN app.",
+        "Share the unique referral link.",
+        "A new customer purchases NordVPN through the link.",
+        "NordVPN adds subscription-time rewards to both accounts."
+      ],
+      "withdrawal": "Additional NordVPN subscription time. Added after eligible purchase.",
+      "restrictions": "Reward is subscription time, not cash. Friend reward depends on monthly versus one-/two-year plan. Subscriptions obtained through Apple App Store or Google Play Store cannot participate as referrers under published guidance.",
+      "completion_time": "Added after eligible purchase."
+    },
+    {
+      "id": "proton-referral-credits",
+      "company": "Proton",
+      "category": "software",
+      "availability": "United Kingdom and other supported international markets",
+      "reward": "Both parties receive $20 in Proton credits when the friend subscribes to an eligible individual paid plan. Referrer can earn up to $1,000 total credits.",
+      "url": "https://proton.me/support/referral-program",
+      "countries": [
+        "GB",
+        "WW"
+      ],
+      "reward_currency": "none",
+      "friend_reward": "Both parties receive $20 in Proton credits when the friend subscribes to an eligible individual paid plan. Referrer can earn up to $1,000 total credits.",
+      "eligibility": "Referrer must be an individual Proton community member without account arrears; Proton for Business plans are excluded. Friend must be new to Proton and use the referral link.",
+      "how_to_earn": [
+        "Open account.proton.me/referral.",
+        "Share the unique referral link with someone new to Proton.",
+        "Friend signs up through the link and subscribes to an eligible paid individual plan.",
+        "After the required subscription period, Proton credits $20 to both accounts."
+      ],
+      "withdrawal": "USD-denominated Proton account credits, not cash. After the referred subscription remains active for one month, or two months for monthly plans.",
+      "restrictions": "Maximum total referral credits are $1,000 per referrer. Credits are not cash withdrawals. Some eligible plans have a two-week trial; the referred user must become a paying subscriber.",
+      "completion_time": "After the referred subscription remains active for one month, or two months for monthly plans."
+    },
+    {
+      "id": "sky-introduce-a-friend",
+      "company": "Sky",
+      "category": "other",
+      "availability": "United Kingdom and other supported international markets",
+      "reward": "Voucher reward for referrer and friend. Value depends on the eligible Sky product and live campaign; the general public help page does not state a single fixed amount.",
+      "url": "https://www.sky.com/help/articles/introduce-a-friend-b",
+      "countries": [
+        "GB",
+        "WW"
+      ],
+      "reward_currency": "GBP",
+      "eligibility": "Friend must be a new customer for eligible Sky Glass, Broadband or Stream services, or a first-time Sky Mobile customer. For Glass, Broadband and Stream, friend must live at a different UK address from referrer. Friend must use own payment details.",
+      "how_to_earn": [
+        "Sign in to Sky's Introduce a Friend page and get a unique referral link.",
+        "Friend uses the link to join an eligible Sky service.",
+        "Friend pays the first bill and completes installation or mobile activation.",
+        "Sky issues the voucher after the cooling-off period."
+      ],
+      "withdrawal": "Voucher through Sky reward partner. Two weeks after the friend's 31-day cooling-off period, once installation or activation and first payment conditions are met.",
+      "restrictions": "Public help page does not state a fixed voucher amount; check the live referral page. Different products have different eligibility rules.",
+      "completion_time": "Two weeks after the friend's 31-day cooling-off period, once installation or activation and first payment conditions are met."
+    },
+    {
+      "id": "quickline-refer-a-friend",
+      "company": "Quickline",
+      "category": "other",
+      "availability": "United Kingdom and other supported international markets",
+      "reward": "Both referrer and friend receive £100 each, with a choice of Amazon voucher, Love2Shop voucher or cashback to a debit card.",
+      "url": "https://quickline.co.uk/knowledge/what-is-refer-a-friend/",
+      "countries": [
+        "GB",
+        "WW"
+      ],
+      "reward_currency": "none",
+      "friend_reward": "Both referrer and friend receive £100 each, with a choice of Amazon voucher, Love2Shop voucher or cashback to a debit card.",
+      "eligibility": "Referrer must be a Quickline customer or eligible scheme participant. Friend must be a new eligible Quickline broadband customer.",
+      "how_to_earn": [
+        "Existing customer signs in to the Quickline referral dashboard or registers for the scheme.",
+        "Obtain and share a unique referral link or QR code.",
+        "Friend uses the link to order an eligible Quickline broadband service.",
+        "After validation, both parties choose an available reward option."
+      ],
+      "withdrawal": "Amazon voucher, Love2Shop voucher or cashback to debit card. After referral validation; check dashboard terms for processing time.",
+      "restrictions": "Quickline service availability is regional. Official support article describes £100 each; verify current dashboard offer and full terms. Compare broadband price, contract and coverage.",
+      "completion_time": "After referral validation; check dashboard terms for processing time."
+    }
+  ]
+}
