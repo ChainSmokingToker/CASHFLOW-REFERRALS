@@ -47,7 +47,7 @@ The catalogue is public data. Never put personal finance records, referral ident
 
 ## Catalogue status
 
-Release 4 contains 25 referral programme records. Fourteen additions have been discovered across UK referral directories and independently checked against provider-owned referral pages, FAQs or terms before inclusion. These directories are discovery sources, not authoritative evidence. Some offers are invitation-only or campaign-dependent; variable rewards are explicitly labelled and must not be presented as guaranteed fixed payouts. Rewards and eligibility can change, so the app must show verification dates and direct users to current provider terms. Additions should meet the evidence requirements in [docs/VERIFICATION.md](docs/VERIFICATION.md).
+Release 6 contains 36 referral programme records across banking, cashback, shopping, surveys, software and other services. New entries were discovered through UK referral directories and independently checked against provider-owned referral pages, FAQs or terms before inclusion. Directory listings are discovery leads, not authoritative evidence. Variable and invitation-only rewards are labelled accordingly; non-cash benefits are not presented as withdrawable money. Rewards and eligibility can change, so the app must show verification dates and direct users to current provider terms. Additions should meet the evidence requirements in [docs/VERIFICATION.md](docs/VERIFICATION.md).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/VERIFICATION.md](docs/VERIFICATION.md), and [docs/DATA_FORMAT.md](docs/DATA_FORMAT.md).
 
