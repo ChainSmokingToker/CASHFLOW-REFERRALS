@@ -47,7 +47,7 @@ The catalogue is public data. Never put personal finance records, referral ident
 
 ## Catalogue status
 
-The first researched release contains 11 referral programme records, each linked to official provider information. Rewards and eligibility can change, so the app must show verification dates and direct users to current provider terms. Additions should meet the evidence requirements in [docs/VERIFICATION.md](docs/VERIFICATION.md).
+Release 3 contains 17 referral programme records. Six additions were discovered while reviewing Referral Links UK, TopReferrals and Share My Link, then independently checked against provider-owned referral pages or terms before inclusion. These directories are discovery sources, not authoritative evidence. Rewards and eligibility can change, so the app must show verification dates and direct users to current provider terms. Additions should meet the evidence requirements in [docs/VERIFICATION.md](docs/VERIFICATION.md).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/VERIFICATION.md](docs/VERIFICATION.md), and [docs/DATA_FORMAT.md](docs/DATA_FORMAT.md).
 
