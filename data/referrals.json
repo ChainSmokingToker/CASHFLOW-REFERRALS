@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "catalogue_version": 4,
+  "catalogue_version": 5,
   "generated_at": "2026-12-30T23:59:00Z",
-  "catalogue_notes": "Release 4: 25 referral records. Eight additional programmes discovered via UK referral directories and independently checked against official provider pages, FAQs or terms. Variable and invitation-only offers are labelled as such; limited-time campaigns include explicit deadlines. Aggregator listings are discovery leads only, never sole verification evidence.",
+  "catalogue_notes": "Release 5: 31 referral programmes. Six additional offers across resale, mobile, broadband, surveys and software were added from official provider pages or help centres. Variable rewards and non-cash benefits are explicitly labelled.",
   "referrals": [
     {
       "id": "monzo-refer-a-friend",
@@ -1514,6 +1514,418 @@
         "verified_at": "2026-12-30",
         "verified_by": "CASHFLOW research",
         "notes": "Revolut official referral terms and help centre confirm invitation-only campaign structure, personalised reward, qualifying steps and campaign cap. No fixed amount is claimed."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "vinted-invite-friends",
+      "provider_name": "Vinted",
+      "category": "shopping",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Both parties can earn up to £15 in Vinted vouchers: £5 when the friend lists three items within seven days, then two £5 vouchers when they make a first eligible sale within 30 days.",
+        "currency": "GBP",
+        "amount_minor_units": 1500,
+        "is_variable": false,
+        "reward_type": "voucher"
+      },
+      "summary": "Vinted rewards both the existing member and invited friend with shopping vouchers when the new member lists items and completes a first sale.",
+      "how_it_works": [
+        "Share the unique referral link.",
+        "Friend registers directly through the link in a web browser.",
+        "Both receive £5 when the friend lists three items within seven days.",
+        "Both receive two additional £5 vouchers when the friend sells an item to another member using Buy now within 30 days."
+      ],
+      "eligibility": [
+        "The referral link must be used to register a new account on the same country's Vinted platform.",
+        "Friend's first sale must be to another member, not the referrer."
+      ],
+      "requirements": [
+        "Use the unique link and register directly in a browser.",
+        "List three items within seven days.",
+        "Complete an eligible first sale within 30 days for the remaining vouchers."
+      ],
+      "payout": {
+        "method": "Vinted shopping vouchers for eligible orders of £15 or more",
+        "timing": "Issued as milestones are completed; each voucher expires after 90 days."
+      },
+      "restrictions": [
+        "Vouchers are not cash.",
+        "One voucher per order; eligible order must be £15 or more.",
+        "Country-specific referral programmes apply."
+      ],
+      "official_url": "https://www.vinted.co.uk/help/392/318-inviting-your-friends-to-vinted",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.vinted.co.uk/help/392/318-inviting-your-friends-to-vinted",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.vinted.co.uk/help/418/95-using-vouchers-on-vinted",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Vinted UK Help Centre confirms the £5 + £10 milestones, 7-day listing and 30-day first-sale conditions; vouchers expire after 90 days."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "three-refer-a-friend",
+      "provider_name": "Three UK",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Up to £80 cashback for a successful referral. Reward depends on the eligible Pay Monthly phone, SIM Only or Mobile Broadband purchase; referrer can choose how to share it.",
+        "currency": "GBP",
+        "amount_minor_units": 8000,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "Three customers can invite friends to buy eligible Pay Monthly phones, SIM Only plans or Mobile Broadband through a unique referral link.",
+      "how_it_works": [
+        "Referrer requests a unique referral link from Three.",
+        "Friend uses the link to buy an eligible product directly from Three.",
+        "After order confirmation and the return period, cashback instructions are sent.",
+        "Referrer chooses whether to share the reward with the friend."
+      ],
+      "eligibility": [
+        "Referrer must be a UK resident aged 18 or over.",
+        "Friend must purchase an eligible product through the link."
+      ],
+      "requirements": [
+        "Use the referral link on Three's website.",
+        "Purchase must remain valid through the returns/cancellation period.",
+        "Claim cashback using the supplied instructions."
+      ],
+      "payout": {
+        "method": "Cashback, with the referrer able to share the reward",
+        "timing": "Around seven weeks after order; some products can take up to 90 days."
+      },
+      "restrictions": [
+        "Reward varies by product and may be up to £80.",
+        "Returns or cancellation can invalidate the reward.",
+        "Check the live product reward before ordering."
+      ],
+      "official_url": "https://www.three.co.uk/support/bills-and-contracts/managing-your-account/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.three.co.uk/support/bills-and-contracts/managing-your-account/refer-a-friend",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.three.co.uk/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Three UK confirms up to £80 cashback, eligible product types, referral link, reward-sharing choice and 7-week to 90-day timing."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "hyperoptic-refer-and-earn",
+      "provider_name": "Hyperoptic",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Both parties receive a voucher worth up to £75 for a successful residential broadband referral; referrer can earn up to £1,500 per year for up to 20 eligible referrals.",
+        "currency": "GBP",
+        "amount_minor_units": 7500,
+        "is_variable": true,
+        "reward_type": "voucher"
+      },
+      "summary": "Hyperoptic customers can refer friends, family or neighbours who order residential broadband directly from Hyperoptic.",
+      "how_it_works": [
+        "Referrer obtains a unique link in My Account.",
+        "Friend orders an eligible residential package directly using the link.",
+        "After the new service is active for 30 days, both parties qualify.",
+        "Hyperoptic sends the reward within 90 days of activation."
+      ],
+      "eligibility": [
+        "Eligible residential Hyperoptic package required.",
+        "Orders through comparison sites or affiliate links are excluded."
+      ],
+      "requirements": [
+        "Use the unique link.",
+        "Friend places a direct eligible order.",
+        "Service remains active for 30 days."
+      ],
+      "payout": {
+        "method": "Voucher for each party",
+        "timing": "Within 90 days after activation, provided service has been active for 30 days."
+      },
+      "restrictions": [
+        "Voucher value is up to £75 depending on package.",
+        "Maximum 20 eligible referrals per year.",
+        "Availability depends on Hyperoptic network coverage."
+      ],
+      "official_url": "https://www.hyperoptic.com/home-broadband/refer-and-earn",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.hyperoptic.com/home-broadband/refer-and-earn",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Hyperoptic official page states up to £75 each, 30-day active service, 90-day reward delivery, 20 referrals and direct-order requirement."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "virgin-media-refer-a-friend",
+      "provider_name": "Virgin Media",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Cashback of up to £50 each for eligible broadband, TV and home phone services; mobile referrals can pay up to £25 each. Exact reward depends on product.",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "Virgin Media customers can refer friends using a unique link or code. Both parties can receive cashback after installation and the cancellation period.",
+      "how_it_works": [
+        "Referrer obtains a unique link and code.",
+        "Friend orders an eligible service using the link or code.",
+        "Friend keeps the service through the cooling-off period and required installation period.",
+        "Reward is confirmed through Aklamio and can be paid to a bank account or PayPal."
+      ],
+      "eligibility": [
+        "Friend must be a new customer buying an eligible service.",
+        "Some discounted, partner and short-term contracts are excluded."
+      ],
+      "requirements": [
+        "Use the link for online orders or code for eligible telephone orders.",
+        "Service must remain active through the relevant cancellation period.",
+        "Claim through the referral partner."
+      ],
+      "payout": {
+        "method": "Cashback paid by bank transfer or PayPal through Aklamio",
+        "timing": "After the 30-day cancellation period and 60 days of installed service; processing can take up to nine weeks."
+      },
+      "restrictions": [
+        "Up to £50 each for eligible cable services; up to £25 each for mobile.",
+        "Excluded affiliate/partner channels and contracts shorter than 12 months may not qualify.",
+        "Cancellation can invalidate reward."
+      ],
+      "official_url": "https://www.virginmedia.com/help/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.virginmedia.com/help/refer-a-friend",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.virginmedia.com/refer-a-friend-products",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Virgin Media help and referral portal confirm cash rewards, channel exclusions, eligible products and payout conditions."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "toob-refer-a-friend",
+      "provider_name": "toob",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "A £25 voucher for the referrer and £25 for the friend after the friend's new 12- or 24-month broadband connection has been live for 14 days.",
+        "currency": "GBP",
+        "amount_minor_units": 2500,
+        "is_variable": false,
+        "reward_type": "voucher"
+      },
+      "summary": "Anyone can register as a toob referrer, even if they are not a customer. Both parties receive a £25 voucher when a new customer joins an eligible contract.",
+      "how_it_works": [
+        "Register on toob's referral page and obtain a unique link or QR code.",
+        "Friend uses it to sign up for a 12- or 24-month broadband contract.",
+        "After the connection has been live for 14 days, both receive a £25 voucher."
+      ],
+      "eligibility": [
+        "Anyone can refer.",
+        "Friend must be a new toob customer on an eligible 12- or 24-month contract."
+      ],
+      "requirements": [
+        "Use the unique link or QR code.",
+        "Friend orders an eligible contract.",
+        "Connection remains live for 14 days."
+      ],
+      "payout": {
+        "method": "Voucher; options include Amazon, Marks & Spencer and Tesco",
+        "timing": "After the referred connection has been live for 14 days."
+      },
+      "restrictions": [
+        "Voucher is not cash.",
+        "Broadband availability is limited to toob network areas.",
+        "Check contract price and coverage."
+      ],
+      "official_url": "https://www.toob.co.uk/refer/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.toob.co.uk/refer/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "toob official page states £25 voucher each, anyone-can-refer eligibility, new 12/24-month contract and 14-day live-service condition."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "attapoll-invite-earn",
+      "provider_name": "AttaPoll",
+      "category": "surveys",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "In the UK, both referrer and new user receive £0.40 for a valid sign-up; referrer also earns 10% of the referred user's completed survey earnings for life.",
+        "currency": "GBP",
+        "amount_minor_units": 40,
+        "is_variable": false,
+        "reward_type": "cash"
+      },
+      "summary": "AttaPoll lets users invite friends to its paid-survey app. Both receive a small sign-up bonus and the referrer earns a share of completed survey earnings.",
+      "how_it_works": [
+        "Share the unique referral code or link.",
+        "Friend installs AttaPoll and enters the code within seven days of registration.",
+        "Both receive the UK sign-up reward after a valid referral.",
+        "Referrer receives 10% of the referred user's completed survey earnings."
+      ],
+      "eligibility": [
+        "Users must be at least 18 and live in a supported country.",
+        "UK sign-up reward is £0.40 each; other countries differ."
+      ],
+      "requirements": [
+        "Use the referral code or link.",
+        "Enter code within seven days.",
+        "Only completed surveys marked Survey Complete count toward ongoing share."
+      ],
+      "payout": {
+        "method": "AttaPoll account balance, subject to app withdrawal options and minimum threshold",
+        "timing": "Sign-up reward after valid registration; ongoing share accrues as surveys are completed."
+      },
+      "restrictions": [
+        "Survey availability and earnings vary.",
+        "10% applies to completed survey earnings, not all app activity.",
+        "Survey income is not guaranteed."
+      ],
+      "official_url": "https://attapoll.com/en-gb/ambassadors/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://attapoll.com/en-gb/ambassadors/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "AttaPoll official page shows UK £0.40 sign-up reward for each party and 10% lifetime share; terms require code entry within seven days and age 18+."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "dropbox-referral-storage",
+      "provider_name": "Dropbox",
+      "category": "software",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Both parties receive extra storage: 500 MB per referral for Basic users and 1 GB per referral for Plus users.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "other"
+      },
+      "summary": "Dropbox rewards existing Basic and Plus users with additional cloud storage when a new user creates and validates an account through their invitation.",
+      "how_it_works": [
+        "Sign in to Dropbox and open Refer a friend in account settings.",
+        "Share the custom invite link or send an email invitation.",
+        "Friend creates and validates a new Dropbox account using the link.",
+        "Dropbox adds bonus storage to both accounts."
+      ],
+      "eligibility": [
+        "Referrer must have an eligible Dropbox Basic or Plus account.",
+        "Friend must create and validate a new account through the invitation."
+      ],
+      "requirements": [
+        "Use the unique link or email invitation.",
+        "Friend creates and validates a new account."
+      ],
+      "payout": {
+        "method": "Additional Dropbox storage, not cash",
+        "timing": "After the referred account is created and validated."
+      },
+      "restrictions": [
+        "Basic users receive 500 MB per referral up to 16 GB.",
+        "Plus users receive 1 GB per referral up to 32 GB.",
+        "Shared folders do not count as referrals."
+      ],
+      "official_url": "https://www.dropbox.com/en_GB/refer",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.dropbox.com/en_GB/refer",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Dropbox official UK referral page confirms 500 MB per Basic referral, 1 GB per Plus referral and total caps of 16 GB/32 GB."
       },
       "status": "active",
       "last_updated": "2026-12-30"
