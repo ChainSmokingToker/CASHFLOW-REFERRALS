@@ -1,7 +1,652 @@
 {
   "schema_version": "1.0.0",
-  "catalogue_version": 1,
-  "generated_at": "2026-12-30T00:00:00Z",
-  "catalogue_notes": "Initial empty catalogue. Add only offers verified against current official programme terms.",
-  "referrals": []
+  "catalogue_version": 2,
+  "generated_at": "2026-12-30T23:00:00Z",
+  "catalogue_notes": "First researched release: 11 official referral programme records. Rewards and eligibility can change; check the source and verification date before acting. Variable offers must be checked in the user's own referral dashboard.",
+  "referrals": [
+    {
+      "id": "monzo-refer-a-friend",
+      "provider_name": "Monzo",
+      "category": "banking",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "A referral bonus may be available to both the existing customer and the invited friend. The current amount is shown in the referrer's Monzo invite flow and can vary by campaign.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "Monzo customers can invite friends to open a UK current account and complete the qualifying steps for a referral bonus.",
+      "how_it_works": [
+        "The existing customer generates their unique invite link in Monzo.",
+        "The friend accepts the invitation and applies for a Monzo account within 30 days.",
+        "The friend makes their first card payment within 30 days, following the invite terms."
+      ],
+      "eligibility": [
+        "UK offer page; availability and reward depend on the account's live invite offer.",
+        "Friend must satisfy Monzo's account-opening and identity checks."
+      ],
+      "requirements": [
+        "Use the referrer's unique invitation link.",
+        "Apply within 30 days of accepting the invitation.",
+        "Make the first card payment within the stated 30-day period."
+      ],
+      "payout": {
+        "method": "Referral bonus credited according to the campaign terms shown in Monzo",
+        "timing": "The invite page controls reward timing; check the in-app offer."
+      },
+      "restrictions": [
+        "The reward amount is not fixed on the public information page.",
+        "Offer availability and conditions can change; the referrer must check their personalised invite page.",
+        "Do not open an account solely for a reward without reviewing account features, fees and eligibility."
+      ],
+      "official_url": "https://monzo.com/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://monzo.com/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official public referral page describes the 30-day application and first-card-payment steps but does not publish a fixed reward amount. Amount is intentionally marked variable."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "quidco-refer-a-friend",
+      "provider_name": "Quidco",
+      "category": "cashback",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "The referrer receives £20 on Basic or £25 on Premium; the invited friend receives £10. Both rewards are paid into Quidco accounts after the friend earns £5 in confirmed eligible cashback.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "Quidco rewards existing members for inviting friends who sign up and earn confirmed cashback through eligible purchases.",
+      "how_it_works": [
+        "The existing member shares their personal Quidco referral link.",
+        "The friend signs up through that link.",
+        "The friend earns at least £5 of confirmed eligible cashback from qualifying purchases.",
+        "Quidco adds the referral rewards to both members' accounts."
+      ],
+      "eligibility": [
+        "UK Quidco members; referrer reward depends on Basic or Premium membership.",
+        "The friend must be a new eligible Quidco member."
+      ],
+      "requirements": [
+        "Friend must sign up using the unique referral link.",
+        "Friend must earn £5 in confirmed eligible cashback.",
+        "The £5 threshold can be accumulated across multiple qualifying purchases."
+      ],
+      "payout": {
+        "method": "Quidco account cashback balance",
+        "timing": "After the friend's £5 eligible cashback becomes confirmed."
+      },
+      "restrictions": [
+        "Maximum 10 successful referral rewards in a rolling 12-month period.",
+        "Gift-card purchases, bonus cashback and certain no-spend offers do not count towards the £5 threshold.",
+        "Premium membership costs £1 in any month you shop; do not upgrade solely for a referral without checking the current terms.",
+        "Reward amounts can change; the amount shown at the friend's sign-up may govern."
+      ],
+      "official_url": "https://www.quidco.com/article/refer-a-friend/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.quidco.com/article/refer-a-friend/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://support.quidco.com/en/articles/4126465-sharing-the-cashback-love-refer-a-friend-to-quidco",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official Quidco referral page states Basic/Premium referrer amounts and £10 friend reward; both require £5 confirmed eligible cashback. The reward amount is subject to change."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "moneysupermarket-supersaveclub-referral",
+      "provider_name": "MoneySuperMarket SuperSaveClub",
+      "category": "financial_services",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Both referrer and friend receive a gift card, with value depending on the qualifying product: loans £20; car, home, van and current accounts £15; pet, credit cards and certain energy £10; mobile contracts/SIM-only £5.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "voucher"
+      },
+      "summary": "Eligible SuperSaveClub members can invite friends. A reward is issued when the friend buys a qualifying product through the unique referral link.",
+      "how_it_works": [
+        "An eligible member obtains their unique referral link from SuperSaveClub.",
+        "The friend follows the link, signs in or creates an account, and purchases an eligible product.",
+        "The referrer and friend receive the gift card value assigned to that product, subject to the programme terms."
+      ],
+      "eligibility": [
+        "UK residents aged 18 or over.",
+        "Referrer must have access to the SuperSaveClub referral feature, which requires a qualifying MoneySuperMarket purchase.",
+        "Friend must be a new customer or must not have purchased a qualifying product through MoneySuperMarket since 1 January 2020."
+      ],
+      "requirements": [
+        "Friend must use the unique referral link.",
+        "Friend must log in or create a MoneySuperMarket account.",
+        "Friend must complete a qualifying purchase."
+      ],
+      "payout": {
+        "method": "Gift card selected in the SuperSaveClub wallet, with available redemption options subject to terms",
+        "timing": "MoneySuperMarket says to contact support if the reward has not appeared within 90 days of the qualifying purchase."
+      },
+      "restrictions": [
+        "Not every product or provider qualifies; check the eligible-product list and qualifying banner.",
+        "Certain insurance, credit card, loan, energy and current-account products are excluded.",
+        "The referral programme terms limit rewards to five eligible friends per referrer per calendar year, despite no limit on link sharing.",
+        "A purchase must make financial sense independently of the reward."
+      ],
+      "official_url": "https://www.moneysupermarket.com/refer-a-friend/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.moneysupermarket.com/refer-a-friend/?from=super-save-club",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.moneysupermarket.com/super-save-club/terms/",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official referral page and SuperSaveClub terms list product-dependent reward values and eligibility. The offer is not a simple cash sign-up bonus."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "santander-current-account-referral",
+      "provider_name": "Santander UK",
+      "category": "banking",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£50 cash paid to the referrer and £50 cash paid to the eligible friend.",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": false,
+        "reward_type": "cash"
+      },
+      "summary": "Santander's current-account referral offer pays both parties £50 when an invited new customer opens an eligible account and completes the required funding and card-spending steps.",
+      "how_it_works": [
+        "The invited friend registers using the referrer's unique referral link or code.",
+        "The friend applies for an eligible Everyday, Edge, Edge Up or Edge Explorer current account before 1 February 2027.",
+        "By 1 March 2027, the friend pays at least £100 into the account and makes five eligible debit-card purchases of at least £5 each.",
+        "If all conditions are met, Santander pays both parties £50 by 31 March 2027."
+      ],
+      "eligibility": [
+        "Friend must be a UK resident aged 18 or over.",
+        "Friend must not hold, and must not have held, a Santander current account since 2020.",
+        "Referrer must have received an invitation and hold an eligible open Santander current account."
+      ],
+      "requirements": [
+        "Use the unique referral link or code before the offer is withdrawn.",
+        "Open an eligible account before 1 February 2027.",
+        "Pay in at least £100 by 1 March 2027.",
+        "Make five eligible debit-card purchases of at least £5 each by 1 March 2027."
+      ],
+      "payout": {
+        "method": "Cash paid directly into the Santander current account",
+        "timing": "By 31 March 2027, subject to the account remaining open and eligibility checks."
+      },
+      "restrictions": [
+        "Offer starts 2 December 2026 and may be withdrawn.",
+        "Maximum five referral rewards per referrer per calendar year.",
+        "Cash withdrawals, transfers, direct debits, standing orders and other excluded transactions do not count as eligible card purchases.",
+        "The friend must meet all requirements by the stated deadlines."
+      ],
+      "official_url": "https://www.santander.co.uk/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.santander.co.uk/assets/s3fs-public/AD_documents/Santander_Refer_a%20_Friend_Current%20_Account%20_Offer%20%20_Terms%20_and%20_Conditions%20_BANKMC1216NOV26PUBCDT.pdf",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official Santander offer terms document dated for the December 2026 campaign. This is time-limited; re-check after 1 February 2027 and immediately if Santander withdraws it."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "wise-invite-programme",
+      "provider_name": "Wise",
+      "category": "financial_services",
+      "regions": [
+        "GB",
+        "GLOBAL"
+      ],
+      "reward": {
+        "description": "Wise assigns different invite programmes by region and account. Depending on the programme, the referrer may receive fee credit, cashback or a cash referral reward; invited friends may receive a fee-free transfer or other sign-up benefit. The exact reward and qualifying threshold are shown on the account's invite page.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "other"
+      },
+      "summary": "Wise offers several region-dependent invite programmes for customers who introduce friends to its international money transfer and multi-currency services.",
+      "how_it_works": [
+        "The existing customer opens their Wise invite page and checks which programme applies to their account.",
+        "The customer shares their unique invite link.",
+        "The friend signs up and completes the qualifying action specified in that programme, commonly a qualifying international transfer or eligible card spending.",
+        "The referrer tracks qualification and reward status from their Wise invite page."
+      ],
+      "eligibility": [
+        "Programme availability and rewards depend on the referrer's country and account-specific invite programme.",
+        "The friend must satisfy Wise's customer, identity and product eligibility requirements."
+      ],
+      "requirements": [
+        "Friend must use the invite link.",
+        "Friend must complete the specific qualifying transaction or spend threshold displayed on the invite page.",
+        "Some programme variants exclude same-currency transfers, own-account transfers, cash-like transactions and certain financial transactions."
+      ],
+      "payout": {
+        "method": "Varies by invite programme; may be Wise fee credit, cashback or a claimed referral reward",
+        "timing": "Programme-specific; the invite page shows qualification and claim instructions."
+      },
+      "restrictions": [
+        "Do not assume the example reward amounts in Wise help articles apply to every account or region.",
+        "Some invite variants require a substantial qualifying transfer; never encourage a transfer solely to trigger a reward if it is not otherwise needed.",
+        "Benefits and reward types vary by region and can change."
+      ],
+      "official_url": "https://wise.com/gb/about/referral?category=services",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://wise.com/gb/about/referral?category=services",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://wise.com/uk/help/articles/7EJ5N8pawvwUGm7WxYVnH6/how-does-the-progressive-rewards-invite-program-work",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://wise.com/help/articles/15pQs9ywU6OkL4plmbk908/how-does-the-fee-credit-invite-program-work",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Wise confirms multiple region-specific invite programmes. Reward is deliberately variable and the app must direct users to their own invite page for exact current terms."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "eon-next-refer-a-friend",
+      "provider_name": "E.ON Next",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "A £50 voucher for the existing customer and a £50 voucher for the friend who joins E.ON Next for electricity and gas using the referral link.",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": false,
+        "reward_type": "voucher"
+      },
+      "summary": "Existing E.ON Next customers can refer friends and family who join for home energy supply. Both parties receive a £50 voucher, subject to terms.",
+      "how_it_works": [
+        "The existing customer joins the Mention Me referral scheme through E.ON Next.",
+        "They share their unique referral link.",
+        "The friend signs up to E.ON Next for electricity and gas using that link.",
+        "Both receive a £50 voucher if the referral qualifies."
+      ],
+      "eligibility": [
+        "Referrer must be an eligible E.ON Next customer enrolled in the referral scheme.",
+        "Friend must join E.ON Next for electricity and gas and meet the scheme terms."
+      ],
+      "requirements": [
+        "Use the unique referral link.",
+        "Friend must complete an eligible energy sign-up."
+      ],
+      "payout": {
+        "method": "Voucher",
+        "timing": "After the referred customer joins and the referral is validated; check current programme terms for timing."
+      },
+      "restrictions": [
+        "Voucher, eligibility and qualifying supply terms apply.",
+        "Compare tariffs, standing charges, exit fees and expected annual costs before switching; the reward may be much smaller than a tariff difference.",
+        "Offer can change or be withdrawn."
+      ],
+      "official_url": "https://www.eonnext.com/electricity-and-gas/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.eonnext.com/electricity-and-gas/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "E.ON Next public referral page states £50 voucher for each party. Full terms should be reviewed from the live referral journey before publication of any narrower qualification details."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "british-gas-energy-referral",
+      "provider_name": "British Gas Energy",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "For a qualifying dual-fuel switch, the referrer and friend each receive £25 for electricity and £25 for gas, totalling £50 each. Single-fuel referral values may differ; check the live offer terms.",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": true,
+        "reward_type": "voucher"
+      },
+      "summary": "Existing British Gas energy customers can refer new energy customers. The public page describes shared online gift-voucher rewards for eligible switches.",
+      "how_it_works": [
+        "An existing British Gas customer obtains the energy referral link through the official referral journey.",
+        "The friend follows the referral process and switches an eligible energy supply to British Gas.",
+        "After the qualifying switch is completed, both parties receive the stated voucher reward."
+      ],
+      "eligibility": [
+        "Referrer must be an existing British Gas customer with an online account.",
+        "Friend must be a new eligible energy customer and complete the qualifying switch."
+      ],
+      "requirements": [
+        "Use the correct energy referral route and referral link or details.",
+        "Complete an eligible energy switch; dual-fuel and single-fuel rewards may differ."
+      ],
+      "payout": {
+        "method": "Online gift voucher",
+        "timing": "The public page describes reward after completion; confirm timing in the live scheme terms."
+      },
+      "restrictions": [
+        "The page advertises £25 for electricity and £25 for gas per party for dual-fuel referrals; single-fuel rewards may be lower.",
+        "Existing customer status is required to refer.",
+        "Compare the full tariff and annual cost before switching; do not switch solely for a voucher."
+      ],
+      "official_url": "https://www.britishgas.co.uk/offers/refer-a-friend.html",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.britishgas.co.uk/offers/refer-a-friend.html",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official British Gas page confirms dual-fuel shared £100 total and £25 per fuel per party. Reward recorded as £50 each for dual-fuel; variable flag covers single-fuel variation."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "british-gas-boiler-referral",
+      "provider_name": "British Gas Boiler Installation Referral",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "The existing customer and referred customer each receive a £100 reward option after a qualifying new boiler installation: an Amazon voucher, PayPal payment, or a £50 Hive voucher, subject to the live offer choices.",
+        "currency": "GBP",
+        "amount_minor_units": 10000,
+        "is_variable": true,
+        "reward_type": "other"
+      },
+      "summary": "British Gas customers who have had a new boiler installed by British Gas can refer someone else who needs a new boiler. Both parties may receive a reward after a qualifying installation.",
+      "how_it_works": [
+        "The eligible British Gas customer uses the official new-boiler referral journey.",
+        "They share the referral recommendation with someone who needs a new boiler.",
+        "The referred person purchases and completes an eligible British Gas boiler installation.",
+        "Both parties receive the available reward, subject to the terms."
+      ],
+      "eligibility": [
+        "Referrer must have had a new boiler installed by British Gas and meet the programme requirements.",
+        "The referred person must purchase an eligible new boiler installation."
+      ],
+      "requirements": [
+        "Use the new-boiler referral route, not the energy-supply referral route.",
+        "Complete a qualifying boiler installation."
+      ],
+      "payout": {
+        "method": "Choice of Amazon voucher, PayPal payment or Hive voucher as offered by British Gas",
+        "timing": "After the qualifying installation and validation; check current terms."
+      },
+      "restrictions": [
+        "The public page lists £100 Amazon voucher or PayPal payment, or £50 Hive voucher options for each party.",
+        "A boiler is a major purchase. Compare quotes, warranties, installation scope and total cost; never buy one for the referral reward."
+      ],
+      "official_url": "https://www.britishgas.co.uk/offers/refer-a-friend.html",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.britishgas.co.uk/offers/refer-a-friend.html",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official British Gas page separates the new-boiler referral from energy-supply referral and lists reward options. Confirm live eligibility before adding a personal referral link."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "ecotricity-refer-a-friend",
+      "provider_name": "Ecotricity",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Both parties receive £25 account credit for a qualifying switch to the Green Variable Tariff, or £10 account credit for eligible Fixed or PAYG tariffs. For PAYG customers, the equivalent value is provided as a John Lewis voucher.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "other"
+      },
+      "summary": "Ecotricity customers can refer friends who switch to eligible green energy tariffs. The reward depends on the tariff selected.",
+      "how_it_works": [
+        "The existing customer obtains their unique referral link from their online account or asks Ecotricity for a referral code.",
+        "The friend switches to an eligible Ecotricity tariff using the link or code.",
+        "Once the friend is on supply, both parties receive the reward associated with that tariff."
+      ],
+      "eligibility": [
+        "Referrer must be an Ecotricity customer.",
+        "Friend must switch to an eligible Green Variable, Fixed or PAYG tariff."
+      ],
+      "requirements": [
+        "Use the unique referral link or quote the referral code when switching.",
+        "Friend must complete the switch and become supplied by Ecotricity."
+      ],
+      "payout": {
+        "method": "Account credit, or John Lewis voucher of equivalent value for PAYG customers",
+        "timing": "Ecotricity says rewards are issued within 30 days after the friend is on supply."
+      },
+      "restrictions": [
+        "£25 each applies to Green Variable; £10 each applies to eligible Fixed and PAYG tariffs.",
+        "Check the chosen tariff's principal terms and whether the referrer/friend's payment type changes the reward form.",
+        "Compare energy costs and tariff terms before switching."
+      ],
+      "official_url": "https://www.ecotricity.co.uk/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.ecotricity.co.uk/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official Ecotricity page publishes current reward values by tariff and says rewards arrive within 30 days of the friend being on supply."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "octopus-energy-referral",
+      "provider_name": "Octopus Energy",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£50 Octopus account credit for the existing customer and £50 credit for the friend who joins using the referral link.",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": false,
+        "reward_type": "credit"
+      },
+      "summary": "Existing Octopus Energy customers can share a personal referral link. Both parties receive £50 account credit when the friend joins through the correct direct referral route.",
+      "how_it_works": [
+        "The existing customer signs in to their Octopus Energy account and retrieves their personal referral link.",
+        "The friend uses that link to sign up directly on the Octopus website.",
+        "Octopus applies the referral credit to both accounts when the referral qualifies."
+      ],
+      "eligibility": [
+        "Referrer must be an Octopus Energy customer on supply with an online account.",
+        "Friend must be a new eligible customer and use the referral link directly on Octopus's website."
+      ],
+      "requirements": [
+        "Use the personal referral link.",
+        "Friend must sign up directly through Octopus, not through a switching site or another route."
+      ],
+      "payout": {
+        "method": "Octopus Energy account credit",
+        "timing": "According to the referral scheme after the friend joins and the referral is tracked."
+      },
+      "restrictions": [
+        "Referral credit may not be awarded if the friend joins through a switching site or another route.",
+        "Account credit is not cash and can only be used under Octopus account-credit rules.",
+        "Compare the tariff and expected energy cost before switching."
+      ],
+      "official_url": "https://share.octopus.energy/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://share.octopus.energy/adjective-noun-number",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Octopus referral landing page states £50 credit each and requires the friend to sign up directly using the referral link. Confirm current account-specific offer before publishing a user link."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "airbnb-host-referral",
+      "provider_name": "Airbnb Host Referral",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Variable host referral reward for eligible UK home listings, currently displayed as £55–£704; eligible experience referrals display £39 and services referrals display £78–£157. Amount depends on listing type and eligibility.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "Airbnb members may earn a cash reward by referring eligible new hosts who publish qualifying homes, experiences or services in supported locations.",
+      "how_it_works": [
+        "An Airbnb member opens the official host referral page and shares their unique referral link.",
+        "The referred person creates an eligible listing in a supported location and listing category.",
+        "The referred host completes the programme's qualifying milestones.",
+        "Airbnb pays the applicable reward under the referral terms."
+      ],
+      "eligibility": [
+        "Airbnb members only.",
+        "Eligible locations and listing types only; UK home reward range is shown on the current referral page.",
+        "The referred host and listing must meet Airbnb's current programme rules."
+      ],
+      "requirements": [
+        "Use the unique host referral link.",
+        "Referred host must publish an eligible listing and meet the qualifying requirements in the host referral terms."
+      ],
+      "payout": {
+        "method": "Cash reward through Airbnb's host referral programme",
+        "timing": "After the referred listing meets the programme milestones; see the current referral terms."
+      },
+      "restrictions": [
+        "The public page states displayed reward amounts expire on 16 February 2027.",
+        "Rewards vary by listing type and location; £55–£704 is not a guaranteed amount.",
+        "This is a host-acquisition referral, not a simple guest sign-up bonus.",
+        "Hosting involves legal, tax, safety, insurance and local regulatory responsibilities."
+      ],
+      "official_url": "https://www.airbnb.co.uk/refer",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.airbnb.co.uk/refer",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Airbnb's official host referral page currently displays UK reward ranges and a 16 February 2027 expiry date. Exact amount depends on listing and location; verify current milestones before publishing."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    }
+  ]
 }
