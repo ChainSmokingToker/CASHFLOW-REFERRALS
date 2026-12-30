@@ -1,0 +1,28 @@
+name: Validate referral catalogue
+
+on:
+  push:
+    paths:
+      - "data/**"
+      - "schemas/**"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "data/**"
+      - "schemas/**"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON catalogue
+        run: python3 scripts/validate.py
+      - name: Validate JSON schema syntax
+        run: python3 -m json.tool schemas/referral.schema.json > /dev/null
