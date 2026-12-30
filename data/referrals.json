@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "catalogue_version": 3,
+  "catalogue_version": 4,
   "generated_at": "2026-12-30T23:59:00Z",
-  "catalogue_notes": "Release 3: expanded from 11 to 17 official referral programme records after discovery across Referral Links UK, TopReferrals and Share My Link. New records were independently checked against provider-owned referral pages or terms. Offers are time-sensitive; expired campaigns must be rechecked and paused. Aggregator listings are discovery leads, not proof of validity.",
+  "catalogue_notes": "Release 4: 25 referral records. Eight additional programmes discovered via UK referral directories and independently checked against official provider pages, FAQs or terms. Variable and invitation-only offers are labelled as such; limited-time campaigns include explicit deadlines. Aggregator listings are discovery leads only, never sole verification evidence.",
   "referrals": [
     {
       "id": "monzo-refer-a-friend",
@@ -1014,6 +1014,506 @@
         "verified_at": "2026-12-30",
         "verified_by": "CASHFLOW research",
         "notes": "EDF's official referral page confirms the 16 November 2026 to 5 January 2027 campaign, £100 referrer credit, £75 friend credit and payment after switch and first payment. Recheck immediately after campaign end."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "monese-invite-and-earn",
+      "provider_name": "Monese",
+      "category": "financial_services",
+      "regions": [
+        "GB",
+        "EU"
+      ],
+      "reward": {
+        "description": "Up to £10 each per referred friend: £5 each after the friend orders a physical card and completes their first card transaction, then a further £5 each after the friend spends £500 on card transactions or sends £500 internationally outside the EU/EEA.",
+        "currency": "GBP",
+        "amount_minor_units": 1000,
+        "is_variable": false,
+        "reward_type": "cash"
+      },
+      "summary": "Monese's Invite and Earn programme pays staged rewards to the existing customer and invited friend when the friend opens an account and completes card-use or international-transfer milestones.",
+      "how_it_works": [
+        "The existing customer shares their personal invite code or link from the Monese app.",
+        "The friend signs up using the code or link and orders a physical card.",
+        "After the friend's first successful card transaction, both receive £5.",
+        "After the friend reaches £500 in card transactions or eligible international transfers outside the EU/EEA, both receive another £5."
+      ],
+      "eligibility": [
+        "Referrer and friend must be at least 18 and reside in a country where Monese offers services.",
+        "The friend must be a new eligible Monese customer.",
+        "The programme allows up to 15 referred customers."
+      ],
+      "requirements": [
+        "Friend must use the referrer's unique invite code or link.",
+        "Friend must order a physical card and make a first successful card transaction.",
+        "For the second stage, friend must reach £500 in qualifying card transactions or international transfers outside the EU/EEA."
+      ],
+      "payout": {
+        "method": "Cash bonus credited to Monese accounts",
+        "timing": "£5 each after the first qualifying card transaction; another £5 each after the £500 milestone."
+      },
+      "restrictions": [
+        "Maximum 15 referred customers under the published programme terms.",
+        "The £500 second-stage threshold is substantial; do not spend or transfer money unnecessarily to trigger it.",
+        "Check current in-app terms for country-specific eligibility and any campaign changes."
+      ],
+      "official_url": "https://www.monese.com/features/invite-and-earn",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.monese.com/features/invite-and-earn",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.monese.com/monese-referral-program-terms-and-conditions",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Monese's official referral page states two £5 stages for each party and a maximum of 15 invitees; official programme terms confirm the referral framework."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "pockit-refer-a-friend",
+      "provider_name": "Pockit",
+      "category": "financial_services",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Both parties can receive a variable cash reward between £10 and £100. The amount is shown in the current referral offer and depends on the campaign.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "Pockit pays a variable referral bonus when a new customer opens an account, adds at least £10 and makes eight eligible card purchases within the first 30 days.",
+      "how_it_works": [
+        "The existing customer shares their unique referral link or code from the Pockit app or web account.",
+        "The friend opens a new Pockit account and completes identity verification.",
+        "The friend adds at least £10 to the account.",
+        "The friend makes eight eligible online or in-store Pockit card purchases within the first 30 days.",
+        "Pockit credits the applicable referral bonuses after the qualifying actions."
+      ],
+      "eligibility": [
+        "Referrer must have an active Pockit account.",
+        "Friend must be over 18, new to Pockit and pass identity verification."
+      ],
+      "requirements": [
+        "Friend must use the unique referral code or link.",
+        "Add at least £10 to the Pockit account.",
+        "Make eight eligible card purchases within the first 30 days; ATM cash withdrawals do not count."
+      ],
+      "payout": {
+        "method": "Cash credited to Pockit accounts",
+        "timing": "Pockit says the bonus is credited 30 days after the friend completes all qualifying actions."
+      },
+      "restrictions": [
+        "The reward is variable between £10 and £100 for each party; check the current offer shown in the app.",
+        "The friend must fund the account and make eight genuine purchases. Do not make unnecessary purchases just to earn a reward.",
+        "Pockit may exclude referrals it considers abusive or fraudulent."
+      ],
+      "official_url": "https://help.pockit.com/support/solutions/articles/151000201002-how-can-i-refer-a-friend-",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://help.pockit.com/support/solutions/articles/151000201002-how-can-i-refer-a-friend-",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Current Pockit help-centre article describes £10–£100 cash for each party, £10 minimum top-up, eight card purchases in 30 days and 30-day reward timing. Older 2023 PDF terms are not used."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "snoop-refer-a-friend",
+      "provider_name": "Snoop",
+      "category": "financial_services",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£5 Amazon voucher for the referrer and £5 Amazon voucher for the new user when the new user signs up through the referral link, connects a bank or credit-card account and keeps the app installed and account connected for 28 days.",
+        "currency": "GBP",
+        "amount_minor_units": 500,
+        "is_variable": false,
+        "reward_type": "voucher"
+      },
+      "summary": "Snoop runs a limited, invitation-only referral promotion for selected existing users. Both parties can receive a £5 Amazon voucher after the new user connects a financial account and remains connected for 28 days.",
+      "how_it_works": [
+        "The existing customer must have been served the Amazon referral offer in the Snoop app.",
+        "The referrer shares their personal referral link from the app or referral email.",
+        "The new user downloads Snoop using that link, registers and connects a bank or credit-card account.",
+        "The new user keeps the app installed and the account connected for 28 days.",
+        "Snoop emails the £5 Amazon voucher to each eligible participant."
+      ],
+      "eligibility": [
+        "Referrer must be a registered Snoop customer who has been served the specific Amazon referral reward in the app.",
+        "Friend must never have used Snoop before.",
+        "Both parties must satisfy the campaign terms."
+      ],
+      "requirements": [
+        "Use the personal referral link.",
+        "Connect a bank account or credit-card account by 31 January 2027.",
+        "Keep Snoop installed and the connected account linked for 28 days.",
+        "The terms state that ad-blocking software must not be used on the phone for eligible claims."
+      ],
+      "payout": {
+        "method": "Amazon voucher emailed to each eligible participant",
+        "timing": "On or shortly after 28 days following successful account connection."
+      },
+      "restrictions": [
+        "Promotion is scheduled to end 31 January 2027 and can be withdrawn earlier.",
+        "Only selected Snoop users who see the offer in-app can refer.",
+        "No cash alternative is offered.",
+        "The ad-blocking restriction is part of Snoop's published campaign terms; users should review the privacy implications before participating."
+      ],
+      "official_url": "https://snoop.app/invite/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://snoop.app/invite/",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Snoop's official campaign terms specify £5 Amazon vouchers for both parties, selected referrers, account connection and 28-day retention; current stated end date is 31 January 2027."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "chip-refer-a-friend",
+      "provider_name": "Chip",
+      "category": "financial_services",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£50 cash bonus to the eligible existing Chip customer for each qualifying referral. The public offer does not advertise a separate cash reward for the new customer.",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": false,
+        "reward_type": "cash"
+      },
+      "summary": "Chip's limited-time referral offer pays the existing customer £50 when an invited new customer deposits £1,000 and holds it for 90 days.",
+      "how_it_works": [
+        "The existing Chip customer opens Promos & Referrals in the app and shares their referral link.",
+        "The friend joins Chip using the invitation and completes the qualifying deposit.",
+        "The friend deposits at least £1,000 and keeps the qualifying balance for 90 days.",
+        "Chip awards the £50 referral bonus to the eligible referrer, subject to the campaign terms."
+      ],
+      "eligibility": [
+        "Referrer must be an eligible existing Chip customer with access to the referral offer.",
+        "Friend must be a new eligible Chip customer and satisfy the product and identity checks."
+      ],
+      "requirements": [
+        "Friend must use the referral link or campaign invitation.",
+        "Deposit at least £1,000 and hold it for 90 days."
+      ],
+      "payout": {
+        "method": "Chip cash bonus credited under the promotion terms",
+        "timing": "After the qualifying 90-day holding period and validation."
+      },
+      "restrictions": [
+        "Offer is stated to run from 11 November 2026 until 7 January 2027 at 23:59.",
+        "The £1,000 deposit must remain held for 90 days; this is not a quick or risk-free sign-up bonus.",
+        "The public page advertises £50 for the referrer; it does not promise a matching reward to the friend.",
+        "Check the in-app terms, eligible account type and withdrawal rules before depositing."
+      ],
+      "official_url": "https://www.getchip.uk/promotions/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.getchip.uk/promotions/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Chip's official promotion page states £50 per qualifying referral, £1,000 deposit held for 90 days and campaign end date 7 January 2027. Record intentionally does not claim a friend bonus."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "zilch-refer-a-friend",
+      "provider_name": "Zilch",
+      "category": "financial_services",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£5 Zilch Rewards for the referrer and £5 for the invited friend after the friend is approved and completes the qualifying first Tap and Pay purchase.",
+        "currency": "GBP",
+        "amount_minor_units": 500,
+        "is_variable": false,
+        "reward_type": "points"
+      },
+      "summary": "Zilch rewards both parties with £5 in Zilch Rewards when an eligible new customer joins through a referral and completes the required first purchase.",
+      "how_it_works": [
+        "The existing customer opens My Account in the Zilch app and selects Refer and earn.",
+        "The customer shares their unique referral link.",
+        "The friend signs up through the link, completes identity verification and is approved for a Zilch account within 30 calendar days.",
+        "The friend receives their Zilch card and completes the qualifying first Tap and Pay purchase.",
+        "Zilch awards £5 Rewards to each party."
+      ],
+      "eligibility": [
+        "Referrer must be a UK resident aged 18 or over with an existing Zilch account.",
+        "Friend must be a new eligible customer and be approved for a Zilch account."
+      ],
+      "requirements": [
+        "Use the unique referral link.",
+        "Friend must complete identity verification and receive a Zilch card.",
+        "Friend must complete the qualifying first Tap and Pay purchase."
+      ],
+      "payout": {
+        "method": "Zilch Rewards balance, redeemable towards eligible purchases rather than withdrawable cash",
+        "timing": "After the qualifying referral and purchase are confirmed."
+      },
+      "restrictions": [
+        "Reward is £5 in Zilch Rewards, not cash.",
+        "Zilch states that referral rewards may vary during promotional periods.",
+        "Zilch is a credit product; credit is subject to status and fees may apply. Do not borrow or spend unnecessarily for a referral reward."
+      ],
+      "official_url": "https://www.zilch.com/uk/referral/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.zilch.com/uk/referral/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://help.zilch.com/en/articles/6607-how-do-i-refer-a-friend-to-zilch",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Zilch official referral page confirms £5 Rewards each after first Tap and Pay purchase; November 2026 help article confirms age, account approval and card requirements."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "clearpay-invite-a-friend",
+      "provider_name": "Clearpay",
+      "category": "financial_services",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£10 promotional credit for the referrer and £10 for the invited new customer, each usable against an eligible future Clearpay purchase of £50 or more.",
+        "currency": "GBP",
+        "amount_minor_units": 1000,
+        "is_variable": false,
+        "reward_type": "discount"
+      },
+      "summary": "Clearpay's Invite a Friend scheme gives both parties £10 promotional credit when a new customer signs up through the referral and completes their first qualifying purchase.",
+      "how_it_works": [
+        "The existing customer shares their referral code or link from the Clearpay app.",
+        "The friend signs up through the referral and completes their first Clearpay purchase.",
+        "The referrer receives a £10 promotional code and the friend receives £10 referral credit.",
+        "Each party redeems their credit against an eligible future Clearpay purchase of at least £50."
+      ],
+      "eligibility": [
+        "Referrer must be an eligible Clearpay customer.",
+        "Friend must be a new customer without an active Clearpay account and must not have had an active account within the previous 12 calendar months."
+      ],
+      "requirements": [
+        "Friend must register through the unique referral link or code.",
+        "Friend must complete their first Clearpay purchase over £50.",
+        "Each £10 referral credit must be used on an eligible future purchase of £50 or more."
+      ],
+      "payout": {
+        "method": "One-time promotional credit applied to eligible Clearpay purchases, not cash",
+        "timing": "Issued after the qualifying first purchase; each promo expires 90 days after issue."
+      },
+      "restrictions": [
+        "Promotional credit is not cash and is one-time use only.",
+        "Each credit expires 90 days after issue.",
+        "Clearpay credit is subject to status; late fees up to £24 per order may apply and missed payments can affect future access to credit.",
+        "Do not buy something unnecessary or use instalment credit just to obtain the discount."
+      ],
+      "official_url": "https://www.clearpay.co.uk/en-GB/refer",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.clearpay.co.uk/en-GB/refer",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.clearpay.co.uk/en-GB/refer-terms",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Clearpay's official referral page and terms confirm £10 credit for each party, £50 minimum purchase, 12-month new-customer rule and 90-day voucher expiry."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "klarna-invite-friends",
+      "provider_name": "Klarna",
+      "category": "financial_services",
+      "regions": [
+        "GB",
+        "GLOBAL"
+      ],
+      "reward": {
+        "description": "Referral rewards are awarded as cashback reward points. The exact reward amount, campaign cap and qualifying actions are displayed in the eligible customer's Klarna app and may vary by campaign or country.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "points"
+      },
+      "summary": "Eligible Klarna customers can share unique invite links and earn cashback reward points when friends complete the current in-app referral campaign steps.",
+      "how_it_works": [
+        "An eligible existing customer opens the referral feature in the Klarna app and shares their unique invite link.",
+        "The friend uses the link and follows the prompts in the current campaign.",
+        "The referrer tracks referral progress and rewards in the Klarna app."
+      ],
+      "eligibility": [
+        "Referrer must be an existing Klarna customer with no outstanding overdue balance.",
+        "Friend must be eligible to create a Klarna account in their country.",
+        "Campaign availability, caps and friend eligibility vary."
+      ],
+      "requirements": [
+        "Friend must use the unique referral link before creating their account.",
+        "Friend must complete the qualifying actions shown in the current in-app campaign."
+      ],
+      "payout": {
+        "method": "Cashback reward points credited to Klarna Balance",
+        "timing": "After the friend completes the campaign steps; track status in the Klarna app."
+      },
+      "restrictions": [
+        "No fixed public reward amount is stated on the general referral page; do not display the £10 directory claim as guaranteed.",
+        "Klarna Balance is required to redeem rewards.",
+        "Campaign caps and qualifying actions vary; check the personalised invitation before participating."
+      ],
+      "official_url": "https://www.klarna.com/uk/refer-a-friend/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.klarna.com/uk/refer-a-friend/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.klarna.com/uk/help/products-and-services/how-do-klarna-referrals-work/",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.klarna.com/uk/help/products-and-services/who-is-eligible-to-refer-friends/",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Klarna official referral page confirms cashback points, unique links, existing-customer eligibility and app-based tracking. Public page does not disclose a fixed amount or universal qualifying steps; record is explicitly variable."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "revolut-invite-friends",
+      "provider_name": "Revolut",
+      "category": "financial_services",
+      "regions": [
+        "GB",
+        "EU",
+        "GLOBAL"
+      ],
+      "reward": {
+        "description": "Campaign-specific reward for the referrer; the amount and whether the invitee also receives a reward are defined in the personalised email or in-app invitation. No universal public reward amount.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "Selected Revolut Personal customers can earn a referral reward by inviting a new customer who completes the campaign-specific account, identity, funding, card-order and eligible-purchase steps.",
+      "how_it_works": [
+        "The existing customer must receive a referral campaign invitation by email or in the Revolut app.",
+        "The customer shares the unique referral link from the referrals area with someone they know and have permission to contact.",
+        "The friend opens their first eligible Revolut Personal account using the link, verifies identity, adds funds, orders a physical card and makes the required eligible card payments.",
+        "The referrer tracks completion and reward status in the Revolut app."
+      ],
+      "eligibility": [
+        "Referrer must have an active, unrestricted Revolut Personal account and receive a campaign invitation.",
+        "Friend must not already have a Revolut Personal account and must be eligible in their country.",
+        "The invitee reward, if any, depends on the campaign invitation."
+      ],
+      "requirements": [
+        "Use the unique campaign referral link.",
+        "Complete identity verification and add money through an eligible method.",
+        "Order a physical card and make the required eligible card payments before the campaign deadline.",
+        "Follow the exact number, amount and timing of transactions shown in the invitation."
+      ],
+      "payout": {
+        "method": "Cash or other reward as specified in the personalised campaign invitation",
+        "timing": "After all campaign steps are completed and validated before the invitation deadline."
+      },
+      "restrictions": [
+        "Only selected customers receive referral invitations; the programme is not a universal guaranteed bonus.",
+        "Revolut states a maximum of five successful referrals within each campaign period in its general campaign guidance.",
+        "Transfers between Revolut customers, gambling, gift cards, money transfers and some financial transactions do not count as eligible purchases.",
+        "Revolut prohibits unsolicited referrals and misleading promotion; share only with people you know who agree to receive it."
+      ],
+      "official_url": "https://www.revolut.com/en-GB/legal/referrals-terms/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.revolut.com/en-GB/legal/referrals-terms/",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://help.revolut.com/en-GB/help/referrals/more-help-with-referrals/referrals-new/what-are-the-conditions-of-the-referral-campaign/",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Revolut official referral terms and help centre confirm invitation-only campaign structure, personalised reward, qualifying steps and campaign cap. No fixed amount is claimed."
       },
       "status": "active",
       "last_updated": "2026-12-30"
