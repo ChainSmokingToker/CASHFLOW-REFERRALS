@@ -47,7 +47,7 @@ The catalogue is public data. Never put personal finance records, referral ident
 
 ## Catalogue status
 
-The initial catalogue is intentionally empty. No offer will be published until its terms, eligibility, reward, source and verification date have been checked against an authoritative source.
+The first researched release contains 11 referral programme records, each linked to official provider information. Rewards and eligibility can change, so the app must show verification dates and direct users to current provider terms. Additions should meet the evidence requirements in [docs/VERIFICATION.md](docs/VERIFICATION.md).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/VERIFICATION.md](docs/VERIFICATION.md), and [docs/DATA_FORMAT.md](docs/DATA_FORMAT.md).
 
