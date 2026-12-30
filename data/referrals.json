@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "catalogue_version": 2,
-  "generated_at": "2026-12-30T23:00:00Z",
-  "catalogue_notes": "First researched release: 11 official referral programme records. Rewards and eligibility can change; check the source and verification date before acting. Variable offers must be checked in the user's own referral dashboard.",
+  "catalogue_version": 3,
+  "generated_at": "2026-12-30T23:59:00Z",
+  "catalogue_notes": "Release 3: expanded from 11 to 17 official referral programme records after discovery across Referral Links UK, TopReferrals and Share My Link. New records were independently checked against provider-owned referral pages or terms. Offers are time-sensitive; expired campaigns must be rechecked and paused. Aggregator listings are discovery leads, not proof of validity.",
   "referrals": [
     {
       "id": "monzo-refer-a-friend",
@@ -644,6 +644,376 @@
         "verified_at": "2026-12-30",
         "verified_by": "CASHFLOW research",
         "notes": "Airbnb's official host referral page currently displays UK reward ranges and a 16 February 2027 expiry date. Exact amount depends on listing and location; verify current milestones before publishing."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "lloyds-current-account-referral",
+      "provider_name": "Lloyds Bank",
+      "category": "banking",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Both the referrer and eligible new customer receive £30 cash credit after the friend opens a qualifying Lloyds current account using the referral link.",
+        "currency": "GBP",
+        "amount_minor_units": 3000,
+        "is_variable": false,
+        "reward_type": "cash"
+      },
+      "summary": "Eligible Lloyds current-account customers can invite new customers. Both parties receive £30 after the friend opens an eligible account through the referral link.",
+      "how_it_works": [
+        "The existing customer generates and shares a referral link in the Lloyds mobile app.",
+        "The friend uses the link and opens an eligible Lloyds current account within 14 calendar days.",
+        "Lloyds pays £30 to the referrer and friend within 35 calendar days of the account opening."
+      ],
+      "eligibility": [
+        "Referrer must hold a qualifying Lloyds current account.",
+        "Friend must be a new Lloyds customer and pass account-opening checks.",
+        "Student, Under 19s, Smart Start and specified excluded accounts do not qualify."
+      ],
+      "requirements": [
+        "Friend must use the referral link within its 14-day validity period.",
+        "Friend must successfully open an eligible current account."
+      ],
+      "payout": {
+        "method": "Cash credit into the referrer's oldest Lloyds or Halifax current account and the friend's new Lloyds account",
+        "timing": "Within 35 calendar days of the friend's account opening."
+      },
+      "restrictions": [
+        "Maximum five paid referrals per calendar year.",
+        "Referral links expire after 14 days; generate a new link if needed.",
+        "Offer may change or be withdrawn without notice.",
+        "An account opening is subject to eligibility and approval; do not open an account solely for the reward."
+      ],
+      "official_url": "https://www.lloydsbank.com/current-accounts/refer-a-friend.html",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.lloydsbank.com/current-accounts/refer-a-friend.html",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Discovered during cross-checking UK referral directories; reward, link validity, exclusions and annual paid-referral cap confirmed on Lloyds' official page."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "starling-bank-refer-a-friend",
+      "provider_name": "Starling Bank",
+      "category": "banking",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£25 for the referrer and £25 for the invited friend, paid into their Starling Friend Fund Space after the friend opens a personal current account and sets up a Direct Debit within 30 days.",
+        "currency": "GBP",
+        "amount_minor_units": 2500,
+        "is_variable": false,
+        "reward_type": "cash"
+      },
+      "summary": "Eligible Starling personal current-account customers can invite friends. Both receive £25 when the friend opens a personal account and sets up a Direct Debit within the qualifying period.",
+      "how_it_works": [
+        "The existing customer finds their referral code in the Starling app.",
+        "The friend enters the code during personal current-account onboarding.",
+        "The friend sets up a Direct Debit within 30 days of opening the account.",
+        "Starling credits £25 to each eligible customer's Friend Fund Space."
+      ],
+      "eligibility": [
+        "Referrer must have an active, unrestricted eligible Starling account and be invited to participate.",
+        "Friend must be aged 18 or over, eligible to open a personal current account and must never have held a Starling account."
+      ],
+      "requirements": [
+        "Use the referral code during onboarding.",
+        "Open a personal current account.",
+        "Set up a Direct Debit within 30 days of account opening."
+      ],
+      "payout": {
+        "method": "£25 credited to each person's Starling Friend Fund Space",
+        "timing": "Within 30 days after all reward conditions are met, subject to the programme terms."
+      },
+      "restrictions": [
+        "The public referral page states a maximum of 10 paid referrals.",
+        "Business, joint, teen, under-16, student, savings and currency accounts are not covered by the personal-account referral offer.",
+        "Reward conditions may differ by invitation or campaign; check the in-app referral screen and current terms."
+      ],
+      "official_url": "https://www.starlingbank.com/refer-a-friend/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.starlingbank.com/refer-a-friend/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.starlingbank.com/legal/terms/starling-referral-terms/",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Current official referral page confirms £25 each, personal account, Direct Debit within 30 days and up to 10 referrals. Terms effective 24 August 2026 explain invitation and eligibility requirements."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "ovo-energy-refer-a-friend",
+      "provider_name": "OVO Energy",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "For a qualifying dual-fuel switch, both parties receive £50 energy account credit; for a single-fuel switch, both receive £25 credit (gas credit is £23.81 before VAT adjustment).",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": true,
+        "reward_type": "credit"
+      },
+      "summary": "Existing eligible OVO energy customers can invite friends and family. The reward is energy-account credit and depends on whether the friend switches gas and electricity or one fuel.",
+      "how_it_works": [
+        "The existing customer shares their unique referral link from the OVO app.",
+        "The friend uses that link to switch to OVO as a new eligible customer.",
+        "The friend must have a credit meter and pay by monthly Direct Debit.",
+        "After 90 days with OVO, the applicable credit is applied to both energy accounts."
+      ],
+      "eligibility": [
+        "Referrer must be an existing OVO customer with a credit meter; prepayment customers are excluded.",
+        "Friend must be new to OVO and must not have been an OVO customer in the previous three months.",
+        "Friend must use the referral link, have a credit meter and set up a monthly Direct Debit."
+      ],
+      "requirements": [
+        "Use the personalised referral link to sign up.",
+        "Complete the qualifying switch and set up a Direct Debit.",
+        "Remain eligible through the 90-day qualifying period."
+      ],
+      "payout": {
+        "method": "OVO energy account credit, not cash and not withdrawable",
+        "timing": "Applied around Day 90 after the successful switch, provided all conditions remain met."
+      },
+      "restrictions": [
+        "Dual fuel: £50 credit each. Single electricity: £25 each. Single gas: £23.81 each before VAT adjustment.",
+        "Prepayment meter customers are excluded.",
+        "The credit cannot be paid into a bank account or transferred.",
+        "OVO says the link should be shared with close friends and family; do not spam.",
+        "Compare tariff rates and standing charges before switching."
+      ],
+      "official_url": "https://www.ovoenergy.com/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.ovoenergy.com/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.ovoenergy.com/terms/referral-programme",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Official OVO referral page and programme terms confirm the dual-fuel/single-fuel credit amounts, eligibility and 90-day payment period."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "uw-refer-a-friend",
+      "provider_name": "Utility Warehouse",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "£50 bill credit for the existing customer and £50 bill credit for the referred friend after the friend joins UW as a homeowner and takes at least two eligible services.",
+        "currency": "GBP",
+        "amount_minor_units": 5000,
+        "is_variable": false,
+        "reward_type": "credit"
+      },
+      "summary": "Utility Warehouse customers can refer homeowner friends. Both parties receive £50 bill credit when the friend joins and takes at least two eligible services.",
+      "how_it_works": [
+        "The existing customer shares their personal referral link from the UW app or My Account.",
+        "The friend uses the link to join UW and signs up for at least two different eligible services.",
+        "The required services go live and the qualifying bill is processed.",
+        "UW applies the £50 bill credit to each eligible account."
+      ],
+      "eligibility": [
+        "Referrer must be an existing UW customer and not a UW Partner.",
+        "Friend must be a new customer, a homeowner and live at a different address from the referrer.",
+        "Eligible services include energy, broadband, mobile, Boiler & Home Cover or Income Protector, subject to the detailed service-counting rules."
+      ],
+      "requirements": [
+        "Use the personal referral link.",
+        "Friend must be a homeowner at a different address.",
+        "Friend must take at least two different eligible services and keep at least two live until the second bill is processed."
+      ],
+      "payout": {
+        "method": "One-off bill credit on each UW account",
+        "timing": "Within 60 days of the friend's successful sign-up, subject to the programme terms and qualifying services."
+      },
+      "restrictions": [
+        "Two energy fuels count as one service; two insurance services also count as one service.",
+        "Some mobile SIM combinations have special counting rules.",
+        "This is bill credit, not cash.",
+        "Check the complete service bundle price and contract terms before joining; do not buy unwanted services for a referral reward."
+      ],
+      "official_url": "https://uw.co.uk/win-win",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://uw.co.uk/win-win",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://uw.co.uk/legal/terms-conditions/refer-a-friend",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "UW official offer page and terms confirm £50 each, homeowner requirement, two eligible services and different-address condition."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "topcashback-refer-and-earn",
+      "provider_name": "TopCashback",
+      "category": "cashback",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "The new member can receive a £10 sign-up bonus and the referrer receives £20 as a Classic member or £25 as a Plus member after the new member earns at least £10 approved cashback at eligible brands within 180 days.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "cash"
+      },
+      "summary": "TopCashback's Refer & Earn promotion rewards an existing member and a new member after the new member earns the required amount of approved cashback from eligible purchases.",
+      "how_it_works": [
+        "The existing member shares their personal referral link.",
+        "The new member joins through the link during the promotional window.",
+        "The new member earns at least £10 approved cashback at eligible brands within 180 days.",
+        "TopCashback awards the new member's £10 sign-up bonus and the referrer's tier-dependent referral bonus."
+      ],
+      "eligibility": [
+        "New member must join through a valid referral link between 18 December 2026 and 31 January 2027, 11:59pm GMT, for the currently published sign-up promotion.",
+        "New member must be eligible as a genuinely new TopCashback member.",
+        "Referrer reward depends on Classic or Plus membership."
+      ],
+      "requirements": [
+        "Use the valid referral link to join.",
+        "New member must earn at least £10 approved cashback at eligible brands within 180 days.",
+        "Excluded brands and transaction types do not count; check the current terms."
+      ],
+      "payout": {
+        "method": "TopCashback cashback balance, withdrawable subject to account rules",
+        "timing": "After the £10 qualifying approved cashback threshold is reached and confirmed."
+      },
+      "restrictions": [
+        "Current sign-up bonus campaign ends 31 January 2027; re-check before listing after that date.",
+        "Referrer receives £20 on Classic or £25 on Plus; new member receives £10.",
+        "The £10 qualifying cashback must be approved and earned within 180 days.",
+        "Do not make purchases you would not otherwise make just to unlock the bonus."
+      ],
+      "official_url": "https://www.topcashback.co.uk/refer-and-earn/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.topcashback.co.uk/refer-and-earn/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://www.topcashback.co.uk/referrals/terms/",
+          "source_type": "official_terms",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "TopCashback's official referral page and current terms confirm the £10 approved cashback threshold, 180-day window, £20 Classic/£25 Plus referrer bonus and £10 new-member bonus campaign dates."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "edf-energy-festive-refer-a-friend-2026",
+      "provider_name": "EDF Energy",
+      "category": "other",
+      "regions": [
+        "GB"
+      ],
+      "reward": {
+        "description": "Under the festive campaign, the referrer receives £100 energy account credit and the new customer receives £75 energy account credit after a qualifying switch and first payment.",
+        "currency": "GBP",
+        "amount_minor_units": 10000,
+        "is_variable": false,
+        "reward_type": "credit"
+      },
+      "summary": "EDF's limited-time festive referral campaign rewards existing customers for referring friends who switch to EDF. The referrer receives £100 account credit and the friend receives £75.",
+      "how_it_works": [
+        "The existing EDF customer gets their exclusive referral link from MyAccount.",
+        "The friend uses the link to switch to an eligible EDF energy tariff.",
+        "After the friend has switched and made their first payment, EDF credits both accounts according to the campaign terms."
+      ],
+      "eligibility": [
+        "The offer applies to referrals made between 16 November 2026 and 5 January 2027.",
+        "Referrer must be an eligible EDF customer with access to a referral link.",
+        "Friend must be a new eligible residential EDF customer and complete a qualifying switch."
+      ],
+      "requirements": [
+        "Referral must be made within the campaign period.",
+        "Friend must use the referrer's exclusive link.",
+        "Friend must complete the switch and make their first payment."
+      ],
+      "payout": {
+        "method": "EDF energy account credit, not cash",
+        "timing": "Shortly after the referred friend has switched and made their first payment, subject to terms."
+      },
+      "restrictions": [
+        "Campaign ends 5 January 2027 and may be withdrawn or changed under its terms.",
+        "Reward amounts differ: £100 for referrer and £75 for friend.",
+        "Credit is applied to energy accounts, not paid as cash.",
+        "Compare tariff rates, standing charges and exit terms before switching."
+      ],
+      "official_url": "https://www.edfenergy.com/refer-a-friend",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.edfenergy.com/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "EDF's official referral page confirms the 16 November 2026 to 5 January 2027 campaign, £100 referrer credit, £75 friend credit and payment after switch and first payment. Recheck immediately after campaign end."
       },
       "status": "active",
       "last_updated": "2026-12-30"
