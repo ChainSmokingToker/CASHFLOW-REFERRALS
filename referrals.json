@@ -477,24 +477,24 @@
       "company": "Zilch",
       "category": "financial_services",
       "availability": "United Kingdom",
-      "reward": "£5 Zilch Rewards for the referrer and £5 for the invited friend after the friend is approved and completes the qualifying first Tap and Pay purchase.",
+      "reward": "Both the referrer and friend receive £5 in Zilch Rewards when the friend signs up through the unique link, passes identity verification and has a Zilch card issued within 30 days. Promotional amounts can vary.",
       "url": "https://www.zilch.com/uk/referral/",
       "countries": [
         "GB"
       ],
       "reward_currency": "none",
-      "friend_reward": "£5 Zilch Rewards for the referrer and £5 for the invited friend after the friend is approved and completes the qualifying first Tap and Pay purchase.",
-      "eligibility": "Referrer must be a UK resident aged 18 or over with an existing Zilch account. Friend must be a new eligible customer and be approved for a Zilch account.",
+      "friend_reward": "£5 in Zilch Rewards after account approval, identity verification and card issuance within 30 days.",
+      "eligibility": "Referrer must be a UK resident aged 18 or over with an existing Zilch account. Friend must sign up using the unique referral link and be approved for a Zilch account.",
       "how_to_earn": [
-        "The existing customer opens My Account in the Zilch app and selects Refer and earn.",
-        "The customer shares their unique referral link.",
-        "The friend signs up through the link, completes identity verification and is approved for a Zilch account within 30 calendar days.",
-        "The friend receives their Zilch card and completes the qualifying first Tap and Pay purchase.",
-        "Zilch awards £5 Rewards to each party."
+        "Open the Zilch app and go to My Account, then Refer a friend.",
+        "Share the unique referral link.",
+        "The friend signs up through the link and completes identity verification.",
+        "The friend is approved and has their Zilch card issued within 30 calendar days.",
+        "Both accounts receive £5 in Zilch Rewards, subject to the live offer."
       ],
-      "withdrawal": "Zilch Rewards balance, redeemable towards eligible purchases rather than withdrawable cash. After the qualifying referral and purchase are confirmed.",
-      "restrictions": "Reward is £5 in Zilch Rewards, not cash. Zilch states that referral rewards may vary during promotional periods. Zilch is a credit product; credit is subject to status and fees may apply. Do not borrow or spend unnecessarily for a referral reward.",
-      "completion_time": "After the qualifying referral and purchase are confirmed."
+      "withdrawal": "Zilch Rewards in the app, subject to Zilch's redemption rules. Not a cash withdrawal.",
+      "restrictions": "UK residents aged 18 or over. The reward amount may change during promotional periods; the amount shown when the friend signs up applies. Friend must be approved and receive a Zilch card within 30 days.",
+      "completion_time": "After account approval, identity verification and Zilch card issuance within 30 days."
     },
     {
       "id": "clearpay-invite-a-friend",
@@ -1007,6 +1007,101 @@
       "withdrawal": "Free bet credit, not cash. Any winnings from the free bet are credited to the cash balance, excluding the free-bet stake.",
       "restrictions": "18+ only. New customers only; one account per person. The £5 free bet requires at least three selections and minimum total odds of 3.0, and has an expiry shown in the app. The free bet stake is not returned. Duplicate accounts, shared devices and artificial referrals can be excluded.",
       "completion_time": "Normally within 72 hours after the qualifying bet settles."
+    },
+    {
+      "id": "betfred-bingo-refer-a-friend",
+      "company": "Betfred Bingo",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "The referrer receives a £15 Bingo Bonus after the referred friend deposits and stakes at least £5 on Bingo tickets within 14 days. The bonus has a 2x wagering requirement.",
+      "url": "https://www.betfred.com/promotion/bingo-refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The public referral terms describe a £15 Bingo Bonus for the referrer. The friend may separately qualify for the advertised £10 welcome bonus.",
+      "eligibility": "New and existing verified online customers. The referrer must have staked at least £5 on Bingo tickets before referring. The friend must be new to Betfred.",
+      "how_to_earn": [
+        "Refer a new friend to Betfred Bingo using the official referral process.",
+        "The friend registers a new Betfred account.",
+        "Within 14 days of registration, the friend deposits and stakes at least £5 on Bingo tickets.",
+        "Submit the referrer and friend's account details through the official Refer a Friend page.",
+        "Betfred credits the £15 Bingo Bonus within 48 hours after all criteria are met."
+      ],
+      "withdrawal": "Bingo Bonus for Bingo tickets only. Winnings become withdrawable only after the bonus has been wagered twice.",
+      "restrictions": "18+ only. The £15 is bonus credit, not cash. It can only be spent on Bingo tickets and carries a 2x wagering requirement. Friend must be new to Betfred and stake at least £5 within 14 days. Gambling involves risk of loss.",
+      "completion_time": "Within 48 hours after the referral details are submitted and all qualifying criteria are met."
+    },
+    {
+      "id": "id-mobile-refer-a-friend",
+      "company": "iD Mobile",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Both parties can receive cashback of up to £70 each. The amount depends on the eligible phone or SIM-only plan selected by the friend.",
+      "url": "https://www.idmobile.co.uk/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The friend can receive cashback of up to £70, depending on the eligible purchase.",
+      "eligibility": "Referrer and friend must be UK residents aged 18 or over. Friend must purchase an eligible Pay Monthly phone or SIM-only plan directly from iD Mobile using the referral link.",
+      "how_to_earn": [
+        "Generate a referral link through the official iD Mobile referral page.",
+        "Share the link with a friend.",
+        "The friend uses the link and buys an eligible Pay Monthly phone or SIM-only plan directly from iD Mobile.",
+        "The friend pays two full bills and the order passes validation.",
+        "Both parties receive an email explaining how to claim their cashback."
+      ],
+      "withdrawal": "Cashback through iD Mobile's referral partner Aklamio. Claim instructions are sent by email after validation.",
+      "restrictions": "Reward depends on the selected plan and can range from £5 to £35 per person for many SIM-only and handset categories, with some current handset offers higher. Upgrades, purchases through third-party retailers, comparison sites and affiliate partners are excluded. Referral confirmation can take up to 120 days.",
+      "completion_time": "After the friend has paid two full bills; validation can take up to 120 days."
+    },
+    {
+      "id": "smarty-refer-a-friend",
+      "company": "SMARTY",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Both the referrer and friend receive £10, £20 or £40 each, depending on the monthly price of the friend's plan at their first renewal.",
+      "url": "https://smarty.co.uk/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The friend receives the same £10, £20 or £40 reward as the referrer, depending on their chosen plan.",
+      "eligibility": "Existing SMARTY customer must have an activated SIM and use their unique referral link or referral SIM. Friend must be a new SMARTY customer.",
+      "how_to_earn": [
+        "The existing customer obtains their referral link from their SMARTY dashboard or gives the friend their referral SIM.",
+        "The friend joins SMARTY using that link or SIM.",
+        "The friend renews their plan for a third month.",
+        "Both receive an email from Buyapowa inviting them to select their reward."
+      ],
+      "withdrawal": "PayPal cash reward or a gift card from Amazon, John Lewis/Waitrose or Uber, selected through Buyapowa.",
+      "restrictions": "Reward is £40 each for plans costing £15 or more per month, £20 each for plans costing £10 to £14.99, and £10 each for plans below £10. The friend must reach the third-month renewal. Reward selection is subject to the claim window in the email.",
+      "completion_time": "After the friend's third-month renewal; reward invitation normally arrives within 30 days of eligibility."
+    },
+    {
+      "id": "freetrade-free-share-referral",
+      "company": "Freetrade",
+      "category": "financial_services",
+      "availability": "United Kingdom",
+      "reward": "Both the referrer and friend receive a randomly allocated free share worth between £10 and £100.",
+      "url": "https://freetrade.io/free-share",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "A randomly allocated free share worth £10 to £100.",
+      "eligibility": "The referrer must have passed onboarding, completed the W-8BEN form and maintained at least £50 net funding. The friend must be a new eligible customer.",
+      "how_to_earn": [
+        "The eligible customer opens the Free shares section in the Freetrade app.",
+        "They share their unique referral link with a friend.",
+        "The friend accepts the invitation, downloads the app and opens an eligible account.",
+        "The friend funds the account with at least £50 within the first 30 days.",
+        "Once both accounts qualify, the free shares are allocated to their General Investment Accounts."
+      ],
+      "withdrawal": "The free share is credited to a Freetrade General Investment Account. It can be sold, subject to the platform's rules and settlement process.",
+      "restrictions": "The referrer needs at least £50 net funding. Maximum 10 rewarded referrals per calendar month. Free shares are randomly allocated and higher-value shares are less likely. The scheme must only be shared privately with friends and family, not public social media or forums. Investments can fall in value and capital is at risk.",
+      "completion_time": "Free shares are normally revealed and credited within 7 to 10 days after both parties qualify."
     }
   ]
 }
