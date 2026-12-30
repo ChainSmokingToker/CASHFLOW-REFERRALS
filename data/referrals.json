@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "catalogue_version": 5,
+  "catalogue_version": 6,
   "generated_at": "2026-12-30T23:59:00Z",
-  "catalogue_notes": "Release 5: 31 referral programmes. Six additional offers across resale, mobile, broadband, surveys and software were added from official provider pages or help centres. Variable rewards and non-cash benefits are explicitly labelled.",
+  "catalogue_notes": "Release 6: 36 referral programmes. Nine additional programmes across resale, mobile, broadband, surveys and software were added from official provider pages or help centres. Variable rewards and non-cash benefits are explicitly labelled. Directory sites are used for discovery only, never as sole evidence.",
   "referrals": [
     {
       "id": "monzo-refer-a-friend",
@@ -1926,6 +1926,242 @@
         "verified_at": "2026-12-30",
         "verified_by": "CASHFLOW research",
         "notes": "Dropbox official UK referral page confirms 500 MB per Basic referral, 1 GB per Plus referral and total caps of 16 GB/32 GB."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "nordvpn-refer-a-friend",
+      "provider_name": "NordVPN",
+      "category": "software",
+      "regions": [
+        "GB",
+        "GLOBAL"
+      ],
+      "reward": {
+        "description": "Referrer receives three extra months of NordVPN for each successful referral. Friend receives one extra month on a monthly plan or three extra months on a one- or two-year plan.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": false,
+        "reward_type": "discount"
+      },
+      "summary": "NordVPN subscribers can invite new customers using a referral link. Both parties receive additional subscription time after the friend purchases an eligible plan.",
+      "how_it_works": [
+        "Open Refer a friend in Nord Account or eligible NordVPN app.",
+        "Share the unique referral link.",
+        "A new customer purchases NordVPN through the link.",
+        "NordVPN adds subscription-time rewards to both accounts."
+      ],
+      "eligibility": [
+        "Referrer must have an eligible Nord Account and subscription obtained outside Apple App Store or Google Play Store.",
+        "Friend must be new to NordVPN and purchase through the link."
+      ],
+      "requirements": [
+        "Friend must use the referral link.",
+        "Friend must purchase an eligible NordVPN subscription."
+      ],
+      "payout": {
+        "method": "Additional NordVPN subscription time",
+        "timing": "Added after eligible purchase."
+      },
+      "restrictions": [
+        "Reward is subscription time, not cash.",
+        "Friend reward depends on monthly versus one-/two-year plan.",
+        "Subscriptions obtained through Apple App Store or Google Play Store cannot participate as referrers under published guidance."
+      ],
+      "official_url": "https://nordvpn.com/refer-a-friend/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://nordvpn.com/refer-a-friend/",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "NordVPN official referral page confirms three months for referrer, one or three months for friend and new-customer requirement."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "proton-referral-credits",
+      "provider_name": "Proton",
+      "category": "software",
+      "regions": [
+        "GB",
+        "GLOBAL"
+      ],
+      "reward": {
+        "description": "Both parties receive $20 in Proton credits when the friend subscribes to an eligible individual paid plan. Referrer can earn up to $1,000 total credits.",
+        "currency": "USD",
+        "amount_minor_units": 2000,
+        "is_variable": false,
+        "reward_type": "credit"
+      },
+      "summary": "Proton rewards community members with account credits when a new user subscribes to an eligible Proton Mail, Drive, Pass, VPN or Unlimited individual plan.",
+      "how_it_works": [
+        "Open account.proton.me/referral.",
+        "Share the unique referral link with someone new to Proton.",
+        "Friend signs up through the link and subscribes to an eligible paid individual plan.",
+        "After the required subscription period, Proton credits $20 to both accounts."
+      ],
+      "eligibility": [
+        "Referrer must be an individual Proton community member without account arrears; Proton for Business plans are excluded.",
+        "Friend must be new to Proton and use the referral link."
+      ],
+      "requirements": [
+        "Friend must use the unique link.",
+        "Friend must subscribe to an eligible paid plan.",
+        "Subscription must remain active for one month, or two months for monthly plans."
+      ],
+      "payout": {
+        "method": "USD-denominated Proton account credits, not cash",
+        "timing": "After the referred subscription remains active for one month, or two months for monthly plans."
+      },
+      "restrictions": [
+        "Maximum total referral credits are $1,000 per referrer.",
+        "Credits are not cash withdrawals.",
+        "Some eligible plans have a two-week trial; the referred user must become a paying subscriber."
+      ],
+      "official_url": "https://proton.me/support/referral-program",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://proton.me/support/referral-program",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "url": "https://proton.me/refer-a-friend",
+          "source_type": "official_referral_page",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Proton official support and referral pages confirm $20 credits each, eligible plans, $1,000 referrer cap and subscription validation period."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "sky-introduce-a-friend",
+      "provider_name": "Sky",
+      "category": "other",
+      "regions": [
+        "GB",
+        "GLOBAL"
+      ],
+      "reward": {
+        "description": "Voucher reward for referrer and friend. Value depends on the eligible Sky product and live campaign; the general public help page does not state a single fixed amount.",
+        "currency": "GBP",
+        "amount_minor_units": null,
+        "is_variable": true,
+        "reward_type": "voucher"
+      },
+      "summary": "Sky customers can invite new customers to Sky Glass, Sky Broadband or Sky Stream, or eligible first-time Sky Mobile customers. Both receive a voucher after the new customer pays their first bill and meets installation or activation conditions.",
+      "how_it_works": [
+        "Sign in to Sky's Introduce a Friend page and get a unique referral link.",
+        "Friend uses the link to join an eligible Sky service.",
+        "Friend pays the first bill and completes installation or mobile activation.",
+        "Sky issues the voucher after the cooling-off period."
+      ],
+      "eligibility": [
+        "Friend must be a new customer for eligible Sky Glass, Broadband or Stream services, or a first-time Sky Mobile customer.",
+        "For Glass, Broadband and Stream, friend must live at a different UK address from referrer.",
+        "Friend must use own payment details."
+      ],
+      "requirements": [
+        "Use the unique referral link directly.",
+        "Pay the first bill.",
+        "Complete installation or activate mobile account and SIM.",
+        "Remain eligible through the 31-day cooling-off period."
+      ],
+      "payout": {
+        "method": "Voucher through Sky reward partner",
+        "timing": "Two weeks after the friend's 31-day cooling-off period, once installation or activation and first payment conditions are met."
+      },
+      "restrictions": [
+        "Public help page does not state a fixed voucher amount; check the live referral page.",
+        "Different products have different eligibility rules."
+      ],
+      "official_url": "https://www.sky.com/help/articles/introduce-a-friend-b",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://www.sky.com/help/articles/introduce-a-friend-b",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Sky official help page confirms eligible products, unique link, first-bill condition, different-address rule and payout timing; value intentionally variable."
+      },
+      "status": "active",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "quickline-refer-a-friend",
+      "provider_name": "Quickline",
+      "category": "other",
+      "regions": [
+        "GB",
+        "GLOBAL"
+      ],
+      "reward": {
+        "description": "Both referrer and friend receive £100 each, with a choice of Amazon voucher, Love2Shop voucher or cashback to a debit card.",
+        "currency": "GBP",
+        "amount_minor_units": 10000,
+        "is_variable": false,
+        "reward_type": "other"
+      },
+      "summary": "Quickline's digital referral scheme rewards customers for introducing friends to eligible broadband services. Both parties can choose a voucher or cashback.",
+      "how_it_works": [
+        "Existing customer signs in to the Quickline referral dashboard or registers for the scheme.",
+        "Obtain and share a unique referral link or QR code.",
+        "Friend uses the link to order an eligible Quickline broadband service.",
+        "After validation, both parties choose an available reward option."
+      ],
+      "eligibility": [
+        "Referrer must be a Quickline customer or eligible scheme participant.",
+        "Friend must be a new eligible Quickline broadband customer."
+      ],
+      "requirements": [
+        "Use the unique link or QR code.",
+        "Friend completes an eligible broadband order and current programme conditions."
+      ],
+      "payout": {
+        "method": "Amazon voucher, Love2Shop voucher or cashback to debit card",
+        "timing": "After referral validation; check dashboard terms for processing time."
+      },
+      "restrictions": [
+        "Quickline service availability is regional.",
+        "Official support article describes £100 each; verify current dashboard offer and full terms.",
+        "Compare broadband price, contract and coverage."
+      ],
+      "official_url": "https://quickline.co.uk/knowledge/what-is-refer-a-friend/",
+      "referral_url": null,
+      "sources": [
+        {
+          "url": "https://quickline.co.uk/knowledge/what-is-refer-a-friend/",
+          "source_type": "official_faq",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "verified_at": "2026-12-30",
+        "verified_by": "CASHFLOW research",
+        "notes": "Quickline's official support knowledge base states £100 each and reward choices; detailed eligibility and timing should be checked in current dashboard terms."
       },
       "status": "active",
       "last_updated": "2026-12-30"
