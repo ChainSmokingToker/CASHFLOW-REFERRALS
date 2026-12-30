@@ -815,6 +815,198 @@
       "withdrawal": "Amazon voucher, Love2Shop voucher or cashback to debit card. After referral validation; check dashboard terms for processing time.",
       "restrictions": "Quickline service availability is regional. Official support article describes £100 each; verify current dashboard offer and full terms. Compare broadband price, contract and coverage.",
       "completion_time": "After referral validation; check dashboard terms for processing time."
+    },
+    {
+      "id": "betfair-refer-and-earn",
+      "company": "Betfair",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "The existing customer receives £10 cash for each successful referral, up to five referrals (£50 maximum). The referred friend may choose an eligible new-customer offer.",
+      "url": "https://www.betfair.com/betting/promotions",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The referred friend may choose an eligible new-customer offer; the published referral reward is £10 cash for the referrer.",
+      "eligibility": "UK customers aged 18 or over. The friend must be a new Betfair customer and use the referrer's referral link or code.",
+      "how_to_earn": [
+        "The existing customer opts into Refer and Earn and shares their personal referral link.",
+        "The friend opens a new Betfair account using that link.",
+        "Within the first 60 days, the friend stakes at least £10 on eligible Sportsbook, Exchange, Casino or Bingo activity.",
+        "The qualifying bet must settle; cashed-out bets and bonus-funded bets do not count.",
+        "Betfair credits £10 cash to the referrer, normally within 24 hours after qualification."
+      ],
+      "withdrawal": "Cash credited to the referrer's Betfair account; the published terms say it is credited within 24 hours after the qualifying bet settles.",
+      "restrictions": "18+ only. Maximum five referrals. Same-address family members and self-referrals are excluded. Virtual Sports and table games such as Blackjack and Roulette do not count. Real-money gambling can result in losses; the £10 reward is not guaranteed profit.",
+      "completion_time": "Within 24 hours after the referred customer's qualifying bet has settled."
+    },
+    {
+      "id": "paddy-power-refer-a-friend",
+      "company": "Paddy Power",
+      "category": "other",
+      "availability": "United Kingdom and Ireland",
+      "reward": "The referrer receives £20 cash for each successful referral, with additional campaign rewards potentially available for multiple referrals. Maximum five referrals per customer in a rolling 30-day period.",
+      "url": "https://helpcenter.paddypower.com/app/answers/detail/a_id/10280/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The friend can choose an eligible Paddy Power new-customer offer after registering through the referral link.",
+      "eligibility": "Existing and new customers with UK or Ireland accounts, aged 18 or over. The friend must be a new customer and register through the unique referral link.",
+      "how_to_earn": [
+        "The existing customer checks eligibility and shares their unique referral link from the Paddy Power promotion page.",
+        "The friend registers using that link and makes a qualifying debit-card deposit.",
+        "Within the first 14 days, the friend stakes at least £10 on eligible Paddy Power Sports bets at odds of 1/2 (decimal 1.5) or greater.",
+        "The qualifying bet must be settled and placed with real funds, not free-bet funds.",
+        "Paddy Power credits the referral cash reward after the qualifying requirements are met."
+      ],
+      "withdrawal": "Cash credited to the referrer's Paddy Power account after the qualifying bet settles. Additional multi-referral rewards, where offered, follow the promotion paytable.",
+      "restrictions": "18+ only. Maximum five referrals per rolling 30 days. E-wallet deposits including Apple Pay, Skrill, Paysafe, PayPal and Neteller do not qualify. Same-address family members and self-referrals are excluded. Cashed-out, partially cashed-out, void and contingency bets do not qualify. The terms disclose betting activity between referrer and referred customer for scheme purposes.",
+      "completion_time": "The initial £20 is credited after the referred customer's qualifying bet has settled; additional campaign rewards may be paid by midday the following day."
+    },
+    {
+      "id": "kwiff-refer-a-friend",
+      "company": "kwiff",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Both the referrer and the friend receive a £10 operator-selected sports bet. Any winnings, including the stake, can be withdrawn and are not subject to wagering requirements.",
+      "url": "https://corporate.kwiff.com/refer-a-friend/",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "A £10 operator-selected sports bet after registering through the referral link, depositing at least £5 and placing a bet.",
+      "eligibility": "Customers aged 18 or over with a verified kwiff account. The friend must be a genuinely new customer and must use the referral link before depositing and betting.",
+      "how_to_earn": [
+        "The existing customer opens Profile in the kwiff app and selects Refer a Friend.",
+        "They share their unique referral link.",
+        "The friend downloads kwiff through that link and creates a new account.",
+        "The friend deposits at least £5 and places a bet.",
+        "kwiff credits the same £10 operator-selected sports bet to both accounts."
+      ],
+      "withdrawal": "The reward is a sports bet, not withdrawable cash. If it wins, the winnings including the stake can be withdrawn without wagering requirements. If the bet is cancelled or voided, kwiff provides the monetary equivalent.",
+      "restrictions": "18+ only and identity verification required. The operator chooses the bet and the customer cannot select it. Self-referrals and duplicate accounts are excluded. The scheme can be changed or withdrawn and is subject to abuse checks.",
+      "completion_time": "After the referred friend registers, deposits at least £5 and places a bet."
+    },
+    {
+      "id": "bally-casino-refer-a-friend",
+      "company": "Bally Casino",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "The referrer receives £20 cash for each qualifying friend, up to five referrals and £100 total.",
+      "url": "https://www.ballycasino.co.uk/online-games/rewards/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The friend may receive an eligible new-customer welcome offer; the referral scheme's £20 cash reward is paid to the referrer.",
+      "eligibility": "UK customers aged 18 or over. The friend must be a new Bally Casino member, register through the unique link and use the same account currency as the referrer.",
+      "how_to_earn": [
+        "The existing customer shares their unique Bally Casino referral link.",
+        "The friend registers a new account through that link.",
+        "The friend deposits at least £10.",
+        "The friend wagers at least £50 in real money on eligible slots and/or bingo games.",
+        "The referrer receives £20 cash after the qualifying steps are validated."
+      ],
+      "withdrawal": "£20 cash credited to the referrer's Bally Casino account, stated to arrive within 72 hours after the friend completes the qualifying steps.",
+      "restrictions": "18+ only. Maximum five referrals. The £50 qualifying play is on slots and/or bingo for customers registering on or after 6 February 2026. The referrer must also have deposited and wagered. Free spins, demo play and live dealer games do not count. The friend risks real money and can lose their deposit.",
+      "completion_time": "Within 72 hours after the referred friend completes the qualifying steps."
+    },
+    {
+      "id": "virgin-games-refer-a-friend",
+      "company": "Virgin Games",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "The referrer receives £20 cash for each qualifying friend, up to five referrals and £100 total.",
+      "url": "https://www.virgingames.com/uk/red-hot-rewards/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The friend may be offered an eligible Virgin Games welcome offer. The published £20 referral cash reward is paid to the referrer.",
+      "eligibility": "UK customers aged 18 or over. The friend must be a new Virgin Games online casino member and register using the unique referral link in the same account currency as the referrer.",
+      "how_to_earn": [
+        "The existing customer shares their unique Virgin Games referral link.",
+        "The friend registers a new account using the link.",
+        "The friend deposits at least £10.",
+        "The friend wagers at least £50 in real money on eligible slots and/or bingo games.",
+        "Virgin Games credits £20 cash to the referrer after the requirements are met."
+      ],
+      "withdrawal": "£20 cash credited to the referrer's Virgin Games account, normally within 72 hours after qualification.",
+      "restrictions": "18+ only. Maximum five referrals. The referrer must have deposited and wagered previously. Real-cash slots and bingo count; free spins, demo play and live dealer games do not count. Paysafecard deposits are excluded. The friend risks real money and can lose their deposit.",
+      "completion_time": "Within 72 hours after the referred friend completes the qualifying steps."
+    },
+    {
+      "id": "monopoly-casino-refer-a-friend",
+      "company": "MONOPOLY Casino",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "The referrer receives £20 cash for each qualifying friend, up to five referrals and £100 total.",
+      "url": "https://www.monopolycasino.com/promotions/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The friend may receive an eligible new-customer welcome offer. The published £20 referral cash reward is paid to the referrer.",
+      "eligibility": "UK customers aged 18 or over. The friend must be a new MONOPOLY Casino & Sports member and register through the unique referral link using the same account currency as the referrer.",
+      "how_to_earn": [
+        "The existing customer shares their unique MONOPOLY Casino referral link.",
+        "The friend creates a new account through that link.",
+        "The friend deposits at least £10.",
+        "The friend wagers at least £50 in real money on eligible slots and/or bingo games.",
+        "The referrer receives £20 cash after the qualifying activity is validated."
+      ],
+      "withdrawal": "£20 cash credited to the referrer's account within 72 hours after the friend completes the qualifying steps.",
+      "restrictions": "18+ only. Maximum five referrals. The referrer must have deposited and wagered. For registrations on or after 12 January 2026, the £50 qualifying play is limited to slots and/or bingo. Free spins, demo play and live dealer games do not count. The friend risks losing the deposit.",
+      "completion_time": "Within 72 hours after the referred friend completes the qualifying steps."
+    },
+    {
+      "id": "jackpotjoy-refer-a-friend",
+      "company": "Jackpotjoy",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "The referrer receives £20 cash for each qualifying friend, up to five referrals and £100 total.",
+      "url": "https://www.jackpotjoy.com/uk/refer-a-friend",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "The friend may receive an eligible Jackpotjoy new-customer welcome offer. The published £20 referral cash reward is paid to the referrer.",
+      "eligibility": "UK customers aged 18 or over. The friend must be a new Jackpotjoy member and register using the unique referral link in the same account currency as the referrer.",
+      "how_to_earn": [
+        "The existing customer shares their unique Jackpotjoy referral link.",
+        "The friend registers a new account through the link.",
+        "The friend deposits at least £10.",
+        "The friend wagers at least £50 in real money on eligible slots and/or bingo games.",
+        "Jackpotjoy credits £20 cash to the referrer after the friend qualifies."
+      ],
+      "withdrawal": "£20 cash credited to the referrer's Jackpotjoy account within 72 hours after qualification.",
+      "restrictions": "18+ only. Maximum five referrals. The referrer must have deposited and wagered previously. For registrations on or after 12 January 2026, only slots and/or bingo wagers count toward the £50 requirement. Free spins, demo play and live dealer games do not count. The friend risks losing their deposit.",
+      "completion_time": "Within 72 hours after the referred friend completes the qualifying steps."
+    },
+    {
+      "id": "stakemate-refer-a-friend",
+      "company": "Stakemate",
+      "category": "other",
+      "availability": "United Kingdom",
+      "reward": "Both the referrer and the new customer receive a £5 free bet after the referred friend's qualifying bet settles.",
+      "url": "https://www.stakemate.com/promotions",
+      "countries": [
+        "GB"
+      ],
+      "reward_currency": "GBP",
+      "friend_reward": "A £5 free bet after placing and settling the qualifying £10 bet.",
+      "eligibility": "UK residents aged 18 or over. The friend must be a new customer and use the referrer's unique link.",
+      "how_to_earn": [
+        "The existing customer shares their unique Stakemate referral link.",
+        "The friend registers a new Stakemate account through that link.",
+        "The friend places a real-money bet of at least £10 at decimal odds of 2.0 or higher.",
+        "The qualifying bet must settle and must not be cashed out.",
+        "Both accounts receive a £5 free bet, normally within 72 hours of settlement."
+      ],
+      "withdrawal": "Free bet credit, not cash. Any winnings from the free bet are credited to the cash balance, excluding the free-bet stake.",
+      "restrictions": "18+ only. New customers only; one account per person. The £5 free bet requires at least three selections and minimum total odds of 3.0, and has an expiry shown in the app. The free bet stake is not returned. Duplicate accounts, shared devices and artificial referrals can be excluded.",
+      "completion_time": "Normally within 72 hours after the qualifying bet settles."
     }
   ]
 }
